@@ -9,21 +9,17 @@ sus partes se pueden dividir en dos que son partes logicas (Unidad de control, U
 
 ## tipos de registros
 Los registros del procesador se dividen o clasifican según la finalidad a la que sirven o las instrucciones a las que están destinados.
-**registros de datos:**Almacenan valores de datos numéricos como caracteres en minúsculas o comandos. Los procesadores más antiguos tenían un registro de datos especial: el acumulador, que se usaba para ciertas operaciones.
-**Grabación de memoria (MDR):**
-Este es el que mencionamos anteriormente, este es un registro ubicado en el procesador y conectado al bus de datos. Tiene una pequeña capacidad y alta velocidad para escribir o leer datos de un bus que se dirige a la memoria o un puerto de E/S, es decir, a un dispositivo periférico.
-**registros de direcciones:**
-Almacenan las direcciones utilizadas para acceder a la memoria principal o memoria principal que comúnmente llamamos ROM o RAM. En este sentido podemos ver procesadores con registros que solo se utilizan para almacenar direcciones o valores numéricos.
-**Registro de propósito general (GPR)**Estos son registros utilizados para almacenar direcciones o datos generales. Es un tipo de registro mixto sin función específica.
-**Registro de propósito especial (SPR):**En este caso, estamos tratando con registros que almacenan datos sobre el estado del sistema, como un registro de estado o un puntero de instrucción. Se pueden combinar con PSW (Palabra de estado del programa).
-registro estatal
-Se utilizan para almacenar valores reales que determinan cuándo se debe o no ejecutar una declaración. También se conoce como CCR (Registro de código de estado). En este tipo de publicación encontramos:
 
-Registra banderas o "FLAGS". Lo encontraremos en procesadores Intel con arquitectura X86. Estamos tratando con un registro de 16 bits de ancho. Pero tiene 2 sucesores:
-BANDERA, 32 bits de ancho. RFLAGS, de 64 bits de ancho. registro de coma flotante
-En primer lugar, sería conveniente explicar qué es un número de punto flotante. El punto flotante es una fórmula que representa números reales de diferentes tamaños y se utiliza para realizar operaciones aritméticas. Lo encontraremos en sistemas que requieren sistemas de procesamiento muy rápidos.
-Por lo tanto, estos registros contienen estas representaciones en muchas arquitecturas. perfil permanente
-Su propósito es almacenar valores de solo lectura como 0, 1 o π.
+**registros de datos:** Almacenan valores de datos numéricos como caracteres en minúsculas o comandos. Los procesadores más antiguos tenían un registro de datos especial: el acumulador, que se usaba para ciertas operaciones.
+
+**Grabación de memoria (MDR):** Este es el que mencionamos anteriormente, este es un registro ubicado en el procesador y conectado al bus de datos. Tiene una pequeña capacidad y alta velocidad para escribir o leer datos de un bus que se dirige a la memoria o un puerto de E/S, es decir, a un dispositivo periférico.
+
+**registros de direcciones:** Almacenan las direcciones utilizadas para acceder a la memoria principal o memoria principal que comúnmente llamamos ROM o RAM. En este sentido podemos ver procesadores con registros que solo se utilizan para almacenar direcciones o valores numéricos.
+
+**Registro de propósito general (GPR):** Estos son registros utilizados para almacenar direcciones o datos generales. Es un tipo de registro mixto sin función específica.
+
+**Registro de propósito especial (SPR):** En este caso, estamos tratando con registros que almacenan datos sobre el estado del sistema, como un registro de estado o un puntero de instrucción. Se pueden combinar con PSW (Palabra de estado del programa).
+
 ### **Componentes principales de una computadora**
 * Unidad Central de Procesamiento:
 * Tarjeta Madre:
@@ -35,7 +31,28 @@ Su propósito es almacenar valores de solo lectura como 0, 1 o π.
 * Teclado y Mouse: 
 
 # 1.3 La memoria principal(RAM)
+Como ya se conoce la memoria RAM(Random Access Memory) es La memoria principal en las computadoras las cual usa para retener temporalmente documentos , datos o porciones de programas que el microoprocesador o el usuario de la computadora este utilizando en ese momento, cuando se desea utilizar un programa o un archivo de datos las instrucciones y la informacion se carga previamente en la memoria RAM
+
+La unidad central de proceso es uno de los componentes más importantes en el equipo. Es el lugar donde se realizan diversas tareas y se genera una salida. Cuando el microprocesador completa la ejecución de un conjunto de instrucciones, y está listo para realizar la siguiente tarea, recupera la información que necesita de la memoria RAM
+
+### Partes de la memoria
+1. **Tarjeta:** es una placa plastica sobre la ccual estan soldados los componentes de la memoria
+1. **Chips:** Son modulos de memoria volatil
+1. **Conector:** base de memoria que se inserta en la ranura especial
+1. **Muesca:** indica la posicion correcta dentro de la ranura de memoria
+
 # 1.4 El concepto de interrupciones
+Una interrupción es una instrucción que detiene la ejecución de un programa para darle tiempo de procesador a otro proceso más importante. El utilizar una interrupción en ensamblador permite al procesador llevaimg4r a cabo funciones especiales predefinidas por ensamblador llamadas servicios, las cuales permiten entre otras cosas el desplegar información.
+Una interrupción es el rompimiento en la secuencia de un programa para ejecutar un programa especial y las interrupciones se separan en dos tipos, que son de DOS (dependientes del sistema operativo) y de BIOS (dependientes del hardware).
+
+**Interrupciones por Hardware**
+
+Estas son asíncronas a la ejecución del procesador, es decir, se pueden producir en cualquier momento independientemente de lo que esté haciendo el CPU en ese momento
+
+**Interrupciones por Software**
+
+Son aquellas generadas por un programa en ejecución. Para generarlas, existen distintas instrucciones en el código máquina que permiten al programador producir una interrupción.
+
 # 1.5 Llamadas a servicios del sistema
 # 1.6 Modos de direccionamiento
 # 1.7 Proceso de ensamblado y ligado
