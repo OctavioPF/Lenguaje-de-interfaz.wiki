@@ -103,7 +103,52 @@ _**Indirecto:**_
 
 El campo de operando contiene una dirección de memoria, en la que se encuentra la dirección efectiva del operando. Si hace referencia a un registro de la máquina, la dirección de memoria (dirección efectiva) que contiene el dato estará en este registro y hablaremos de direccionamiento indirecto a registro; si hace referencia a una posición de memoria, la dirección de memoria (dirección efectiva) que contiene el dato estará almacenada en esta posición de memoria y hablaremos de direccionamiento indirecto a memoria.
 
-
-
 # 1.7 Proceso de ensamblado y ligado
+
+1. El programa utiliza un editor de texto para crear un archivo de texto ASCII, conocido como archivo de código fuente.
+
+2. El ensamblador lee el archivo de código fuete y produce un archivo de código objeto, una traducción del programa a lenguaje máquina. De manera opcional, produce un archivo de listado. Si ocurre un error, el programador debe regresar al paso 1 y corregir el programa.
+
+3. El enlazador lee el archivo de código objeto y verifica si el programa contiene alguna llamada a los procedimientos en una biblioteca de enlace.
+
+4. La herramienta cargadora del sistema operativo lee el archivo ejecutable y lo carga en memoria, y bifurca la CPU hacia la dirección inicial del programa, para que éste empiece a ejecutarse.
+
+ 
+
+**Edición**
+
+Los archivos fuente de código ensamblador deben estar en formato ASCII standard. Para esto puede usarse cualquier editor que permita crear archivos sin formato.
+
+ 
+**Ensamblado**
+
+El ensamblado se lleva a cabo invocando al MASM. Este puede ser invocado, usando una línea de comando, de la siguiente manera: MASM archivo [,[objeto][,[listado][,[cross]]]]][opciones][;] Dónde: Objeto.- Es el nombre para el archivo objeto. Listado. - Nombre del archivo de listado de ensamblado. cross. Es un archivo de referencias cruzadas.  
+
+Objeto. - Es el nombre para el archivo .OBJ Ejecutable. - Nombre del archivo .EXE Mapa. - Nombre del archivo mapa Librería. - Nombre del archivo biblioteca de rutinas
+
+** _Ejecución_**
+
+Para la ejecución del programa simplemente basta teclear su nombre en el prompt de MS-DOS y teclear ENTER. Con esto el programa será cargado en memoria y el sistema procederá a ejecutarlo. 
+
+El proceso de ensamblado es el mismo sin importar el ensamblador que se está utilizando, aunque para las explicaciones se utilizara la sintaxis del ensamblador _Turbo Assembler_ el cual fue desarrollado por _Borland_ y el enlazador _Turbo Linker_.
+
+
 # 1.8 Desplegado de mensajes en el monitor 
+NASM es un acronimo de Netwide assembler es un ensamblador libre y de codigo abierto el cual es usado para crear programas ensamblador en sistemas operativos como Linux y Windows, es compatible con gran variedad de arquitecturasde CPU y secompone de los siguientes componentes
+
+**_Seccionde definicion de seccion:_** se define las secciones de memoria en las que se guarda datos y codigo
+
+**_Seccion de directivas:_** se establecen las directivas que el ensamblador utilizara en el ensamblado
+
+**_Sección de datos:_** se declaran las variables y se definen los valores iniciales de las mismas
+
+**_Sección de códigos:_** se escribe las instrucciones en lenguaje ensamblador
+
+**_Sección de etiquetas:_** Se puede definir las etiquetas que hacen referencia a direcciones especificas en el código de datos
+
+
+Para poder desplegar un mensaje en el monitor es necesario que el texto a desplegar se escriba en la RAM de visualización de video, para después ser enviado al monitor mediante el controlador de video. El controlador de video es en sí un microprocesador de propósito especial, que libera a la CPU principal del trabajo de controlar el hardware de video.
+Para hacer esto se pueden utilizar varios de los servicios con los que cuenta el lenguaje ensamblador, los cuales se describen con detalle en el apéndice A.
+
+Para detener la pantalla y permitir al usuario ver lo que se ha desplegado en la misma se utiliza el servicio 00 de la interrupción 16h.
+
