@@ -2,11 +2,23 @@
 primeramente se debe de conocer que es el lenguaje ensamblador el cual es de bajo nivel utilizado para programar directamente en el lenguaje maquina 
 La importancia del ensamblador radica principalmente en el hecho de que trabaja directamente con el microprocesador. Por lo tanto, debes conocer su funcionamiento interno. La ventaja es que puede realizar cualquier programa que no sea compatible con el lenguaje de alto nivel. También los programas en lenguaje ensamblador usan menos memoria, contiene un conjunto de memorias que son las instrucciones básicas para computadoras, microprocesadores, microcontroladores y otros circuitos integrados programables. Implementa una representación simbólica de código de máquina binario y otras constantes necesarias para una arquitectura de procesador programable, y es la representación más directa de código de máquina específico de la arquitectura que puede usar un programador. por las ventajas que este lenguaje ofrece todavía es utilizado sin embargo solo para casos específicos por lo cual no es muy comúnmente utilizarlo para programar ya que existen los lenguajes de alto nivel y estos mismos tienen un mejor entendimiento con la maquina y el programador 
 
-# 1.2 El procesador y sus registros internos
-El procesador es un circuito electronico que funciona a la velocidad de un reloj interno, gracias a un cuarzo que es sometido a una corriente electrica y hace que envie pulsos el cual son comunmente llamados pines.
+El lenguaje ensamblador sigue siendo importante en la industria de la tecnología por varias razones como es la **_optimización de rendimientos_** ya que que este tiene un mejor control mas fino del hardware, también es comúnmente usado en la programación de **_Sistemas embebidos_** donde se requiere de recursos limitados y el tamaño del código es critico, es usado en **_Revisión de ingenierías_** el cual es el proceso de descompilar y analizar el código para comprender su funcionamiento.
+ # 1.2 El procesador y sus registros internos
+El procesador es un circuito electrónico que funciona a la velocidad de un reloj interno, gracias a un cuarzo que es sometido a una corriente eléctrica y hace que envie pulsos el cual son comunmente llamados pines.
 sus partes se pueden dividir en dos que son partes logicas (Unidad de control, Unidad de aritrmetica y Logica, Registros ) y partes fisicas(Encapsulado, Zocalo, Chipset, Memoria Cache).
- Un registro es una memoria de alta velocidad y poca capacidad, integrada en el microprocesador![](https://www.profesionalreview.com/wp-content/uploads/2019/11/Jerarquia_memoria-1.png)
 
+### **Componentes principales de una computadora**
+* Unidad Central de Procesamiento: Es el cerebro de la computadora se encarga de realizar cálculos y ejecutar programas
+* Tarjeta Madre: Es el componente principal y conecta todos los componentes
+* Memoria RAM: Almacena datos y programas que se están ejecutando
+* Disco Duro: Almacena archivos y programas permanentes de la computadora
+* Tarjeta de Video: Encargada de generar señal de video para la pantalla
+* Fuente de Poder: Proporciona energia a todos los componentes
+* Pantalla: Muestra la informacion  en la computadora
+* Teclado y Mouse: dispositivos de entrada
+![](https://www.profesionalreview.com/wp-content/uploads/2019/11/Jerarquia_memoria-1.png)
+
+ Un registro es una memoria de alta velocidad y poca capacidad, integrada en el microprocesador
 ## tipos de registros
 Los registros del procesador se dividen o clasifican según la finalidad a la que sirven o las instrucciones a las que están destinados.
 
@@ -20,15 +32,7 @@ Los registros del procesador se dividen o clasifican según la finalidad a la qu
 
 **Registro de propósito especial (SPR):** En este caso, estamos tratando con registros que almacenan datos sobre el estado del sistema, como un registro de estado o un puntero de instrucción. Se pueden combinar con PSW (Palabra de estado del programa).
 
-### **Componentes principales de una computadora**
-* Unidad Central de Procesamiento:
-* Tarjeta Madre:
-* Memoria RAM:
-* Disco Duro:
-* Tarjeta de Video:
-* Fuente de Poder:
-* Pantalla:
-* Teclado y Mouse: 
+
 
 # 1.3 La memoria principal(RAM)
 Como ya se conoce la memoria RAM(Random Access Memory) es La memoria principal en las computadoras las cual usa para retener temporalmente documentos , datos o porciones de programas que el microoprocesador o el usuario de la computadora este utilizando en ese momento, cuando se desea utilizar un programa o un archivo de datos las instrucciones y la informacion se carga previamente en la memoria RAM
@@ -54,6 +58,8 @@ Estas son asíncronas a la ejecución del procesador, es decir, se pueden produc
 Son aquellas generadas por un programa en ejecución. Para generarlas, existen distintas instrucciones en el código máquina que permiten al programador producir una interrupción.
 
 # 1.5 Llamadas a servicios del sistema
+Una llamada al sistema es un método o función que puede invocar un proceso para solicitar un cierto servicio al sistema operativo. Dado que el acceso a ciertos recursos del sistema requieren la ejecución de código en modo privilegiado, el sistema operativo ofrece un conjunto de métodos o funciones que el programa puede emplear para acceder a dichos recursos. En otras palabras, el sistema operativo actúa como intermediario, ofreciendo una interfaz de programación (API) que el programa puede usar en cualquier momento para solicitar recursos gestionados por el sistema operativo.
+
 # 1.6 Modos de direccionamiento
 # 1.7 Proceso de ensamblado y ligado
 # 1.8 Desplegado de mensajes en el monitor 
