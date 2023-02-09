@@ -4,8 +4,8 @@ La importancia del ensamblador radica principalmente en el hecho de que trabaja 
 
 El lenguaje ensamblador sigue siendo importante en la industria de la tecnología por varias razones como es la **_optimización de rendimientos_** ya que que este tiene un mejor control mas fino del hardware, también es comúnmente usado en la programación de **_Sistemas embebidos_** donde se requiere de recursos limitados y el tamaño del código es critico, es usado en **_Revisión de ingenierías_** el cual es el proceso de descompilar y analizar el código para comprender su funcionamiento.
  # 1.2 El procesador y sus registros internos
-El procesador es un circuito electrónico que funciona a la velocidad de un reloj interno, gracias a un cuarzo que es sometido a una corriente eléctrica y hace que envie pulsos el cual son comunmente llamados pines.
-sus partes se pueden dividir en dos que son partes logicas (Unidad de control, Unidad de aritrmetica y Logica, Registros ) y partes fisicas(Encapsulado, Zocalo, Chipset, Memoria Cache).
+El procesador es un circuito electrónico que funciona a la velocidad de un reloj interno, gracias a un cuarzo que es sometido a una corriente eléctrica y hace que envié pulsos el cual son comúnmente llamados pines.
+sus partes se pueden dividir en dos que son partes lógicas (Unidad de control, Unidad de aritmética y Lógica, Registros ) y partes físicas(Encapsulado, Zócalo, Chipset, Memoria Cache).
 
 ### **Componentes principales de una computadora**
 * Unidad Central de Procesamiento: Es el cerebro de la computadora se encarga de realizar cálculos y ejecutar programas
@@ -13,8 +13,8 @@ sus partes se pueden dividir en dos que son partes logicas (Unidad de control, U
 * Memoria RAM: Almacena datos y programas que se están ejecutando
 * Disco Duro: Almacena archivos y programas permanentes de la computadora
 * Tarjeta de Video: Encargada de generar señal de video para la pantalla
-* Fuente de Poder: Proporciona energia a todos los componentes
-* Pantalla: Muestra la informacion  en la computadora
+* Fuente de Poder: Proporciona energía a todos los componentes
+* Pantalla: Muestra la información  en la computadora
 * Teclado y Mouse: dispositivos de entrada
 ![](https://www.profesionalreview.com/wp-content/uploads/2019/11/Jerarquia_memoria-1.png)
 
@@ -35,18 +35,18 @@ Los registros del procesador se dividen o clasifican según la finalidad a la qu
 
 
 # 1.3 La memoria principal(RAM)
-Como ya se conoce la memoria RAM(Random Access Memory) es La memoria principal en las computadoras las cual usa para retener temporalmente documentos , datos o porciones de programas que el microoprocesador o el usuario de la computadora este utilizando en ese momento, cuando se desea utilizar un programa o un archivo de datos las instrucciones y la informacion se carga previamente en la memoria RAM
+Como ya se conoce la memoria RAM(Random Access Memory) es La memoria principal en las computadoras las cual usa para retener temporalmente documentos , datos o porciones de programas que el microprocesador o el usuario de la computadora este utilizando en ese momento, cuando se desea utilizar un programa o un archivo de datos las instrucciones y la información se carga previamente en la memoria RAM
 
 La unidad central de proceso es uno de los componentes más importantes en el equipo. Es el lugar donde se realizan diversas tareas y se genera una salida. Cuando el microprocesador completa la ejecución de un conjunto de instrucciones, y está listo para realizar la siguiente tarea, recupera la información que necesita de la memoria RAM
 
 ### Partes de la memoria
 ![](http://3.bp.blogspot.com/-htv9z5800Jc/VG_Mz4e4uFI/AAAAAAAAASU/XAiDMTUkzsk/s1600/DIMM_Original.png)
 
-1. **Tarjeta:** es una placa plastica sobre la ccual estan soldados los componentes de la memoria
-1. **Chips:** Son modulos de memoria volatil
+1. **Tarjeta:** es una placa plástica sobre la cual están soldados los componentes de la memoria
+1. **Chips:** Son módulos de memoria volátil
 1. **Conector:** base de memoria que se inserta en la ranura especial
-1. **Muesca:** indica la posicion correcta dentro de la ranura de memoria
-1. **Modulos de memoria:** se compone de circuitos integrados soldados sobre un circuito impreso independiente
+1. **Muesca:** indica la posición correcta dentro de la ranura de memoria
+1. **Módulos de memoria:** se compone de circuitos integrados soldados sobre un circuito impreso independiente
 # 1.4 El concepto de interrupciones
 
 Una interrupción es una instrucción que detiene la ejecución de un programa para darle tiempo de procesador a otro proceso más importante. El utilizar una interrupción en ensamblador permite al procesador llevaimg4r a cabo funciones especiales predefinidas por ensamblador llamadas servicios, las cuales permiten entre otras cosas el desplegar información.
@@ -59,6 +59,23 @@ Estas son asíncronas a la ejecución del procesador, es decir, se pueden produc
 **Interrupciones por Software**
 
 Son aquellas generadas por un programa en ejecución. Para generarlas, existen distintas instrucciones en el código máquina que permiten al programador producir una interrupción.
+
+**Interrupciones de nivel alto** 
+
+Son aquellas con alta prioridad y se maneja de forma inmediata por la CPU
+
+**Interrupciones de nivel bajo**
+
+Son aquellas de baja prioridad y se maneja en el orden en que se reciben
+
+**Interrupciones de servicio**
+
+Proporcionan un servicio especifico a la CPU como la gestión del reloj o de entrada y salida de datos
+
+**Interrupciones de tiempo**
+
+Son generados por un CPU para indicar que ha transcurrido un tiempo especifico
+
 
 # 1.5 Llamadas a servicios del sistema
 Una llamada al sistema es un método o función que puede invocar un proceso para solicitar un cierto servicio al sistema operativo. Dado que el acceso a ciertos recursos del sistema requieren la ejecución de código en modo privilegiado, el sistema operativo ofrece un conjunto de métodos o funciones que el programa puede emplear para acceder a dichos recursos. En otras palabras, el sistema operativo actúa como intermediario, ofreciendo una interfaz de programación (API) que el programa puede usar en cualquier momento para solicitar recursos gestionados por el sistema operativo.
