@@ -40,12 +40,15 @@ Como ya se conoce la memoria RAM(Random Access Memory) es La memoria principal e
 La unidad central de proceso es uno de los componentes más importantes en el equipo. Es el lugar donde se realizan diversas tareas y se genera una salida. Cuando el microprocesador completa la ejecución de un conjunto de instrucciones, y está listo para realizar la siguiente tarea, recupera la información que necesita de la memoria RAM
 
 ### Partes de la memoria
+![](http://3.bp.blogspot.com/-htv9z5800Jc/VG_Mz4e4uFI/AAAAAAAAASU/XAiDMTUkzsk/s1600/DIMM_Original.png)
+
 1. **Tarjeta:** es una placa plastica sobre la ccual estan soldados los componentes de la memoria
 1. **Chips:** Son modulos de memoria volatil
 1. **Conector:** base de memoria que se inserta en la ranura especial
 1. **Muesca:** indica la posicion correcta dentro de la ranura de memoria
-
+1. **Modulos de memoria:** se compone de circuitos integrados soldados sobre un circuito impreso independiente
 # 1.4 El concepto de interrupciones
+
 Una interrupción es una instrucción que detiene la ejecución de un programa para darle tiempo de procesador a otro proceso más importante. El utilizar una interrupción en ensamblador permite al procesador llevaimg4r a cabo funciones especiales predefinidas por ensamblador llamadas servicios, las cuales permiten entre otras cosas el desplegar información.
 Una interrupción es el rompimiento en la secuencia de un programa para ejecutar un programa especial y las interrupciones se separan en dos tipos, que son de DOS (dependientes del sistema operativo) y de BIOS (dependientes del hardware).
 
