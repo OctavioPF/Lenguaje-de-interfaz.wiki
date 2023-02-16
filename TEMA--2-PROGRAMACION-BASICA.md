@@ -62,6 +62,26 @@ cuenta la localización del segmento, dada por los registros DS, ES, SS y CS, y
 dentro de dicho registro la dirección del dato específico
 
 # 2.3 Captura básica de cadenas
+
+Dentro del lenguaje ensamblador no existe el tipo de dato cadena (string en otros lenguajes), por lo que para utilizarla es necesario tratar a las cadenas como un conjunto de caracteres reservados bajo el nombre de una sola variable.
+
+El lenguaje ensamblador cuenta con instrucciones que por su naturaleza sirven para el manejo de cadenas, estas son:
+
+**MOVSB:**
+Mueve un byte desde una localidad de memoria hasta otra.
+
+**MOVSW:**
+Mueve una palabra desde una localidad de memoria hasta otra.
+
+**LODSB:**
+Carga en la parte baja del registro acumulador (AL) el valor de la localidad de memoria determinada por DS:SI.
+
+**LODSW:**
+Carga en el registro acumulador (AX) el valor de la localidad de memoria determinada por DS:SI.
+
+Ejemplo:
+![](https://ittlenguajesdeinterfaz.files.wordpress.com/2018/11/captura.png?w=347&h=532)
+****
 # 2.4 Comparación y prueba
 # 2.5 Saltos
 # 2.6 Ciclos condicionales
