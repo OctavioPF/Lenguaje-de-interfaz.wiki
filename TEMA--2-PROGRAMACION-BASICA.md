@@ -80,10 +80,99 @@ Carga en la parte baja del registro acumulador (AL) el valor de la localidad de 
 Carga en el registro acumulador (AX) el valor de la localidad de memoria determinada por DS:SI.
 
 Ejemplo:
+
 ![](https://ittlenguajesdeinterfaz.files.wordpress.com/2018/11/captura.png?w=347&h=532)
+
 ****
 # 2.4 Comparación y prueba
+
+La comparación y prueba son instrucciones especiales con las que cuenta el microprocesador, estas son CMP y TEST respectivamente.
+
+**Comparación (CMP):**
+Esta instrucción compara los dos valores que se le den como parámetros y modifica las banderas de signo (SF), de cero (ZF) y de acarreo (CF) según sea necesario.
+
+**Ejemplo:**
+
+`CMP ah,10h:` Compara el valor almacenado en el registro ah con el valor 10 hexadecimal.
+
+**Prueba (TEST):**
+Verifica que los valores que se le introduzcan como parámetros sean iguales realizando la operación lógica AND, no almacena ningún resultado pero modifica banderas según sea necesario.
+
+
+TEST al, 1: Verifica que el valor almacenado en al sea 1.
+
+![](https://ittlenguajesdeinterfaz.files.wordpress.com/2018/11/958ca-captura.png?w=660)
+
 # 2.5 Saltos
+
+Los saltos son instrucciones que permiten al programador cambiar el orden de ejecución del programa según sea necesario, dentro de ensamblador existen dos tipos de salto principales: condicionales e incondicionales.
+**Saltos Incondicionales:**
+Los saltos incondicionales se utilizan mediante la instrucción JMP, la cual transfiere el control a la línea especificada después de la palabra JMP, la cual puede ser un valor directo o una etiqueta.
+
+También se puede contar como un salto incondicional la instrucción CALL, la cual llama una procedimiento y al terminarla devuelve el control a la línea siguiente de donde se inicio la llamada a procedimiento
+
+**_Ejemplo:_**
+
+* Salto: Etiqueta a la que se hará referencia para el salto incondicional.
+* JMP Salto: Instrucción que indica que el flujo del programa continuara desde la ubicación de la etiqueta Salto.
+
+**Saltos Condicionales:**
+Los saltos condicionales transfieren el control del programa a la ubicación que se les dé como parámetro si al hacer una comparación se cumple la condición establecida en el salto, los saltos condicionales son los siguientes:
+
+**_JA (Jump if Above):_**
+
+Salta cuando el valor es superior, su condición es equivalente al salto JNBE (Jump if Not Below or Equal).
+
+_**JAE (Jump if Above or Equal):**_
+
+Salta cuando el valor es superior o igual, su condición es equivalente al salto JNB (Jump if Not Below).
+
+_**JB (Jump if Below):**_
+
+Salta cuando el valor es menor, su condición es equivalente al salto JNAE (Jump if Not Above or Equal).
+
+_**JBE (Jump if Below or Equal):**_
+
+Salta cuando el valor es menor o igual, su condición es equivalente al salto JNA (Jump if Not Above).
+
+_**JE (Jump if Equal):**_
+
+Salta cuando el valor es igual.
+
+_**JZ (Jump if Zero):**_
+
+Salta cuando el valor es cero.
+
+_**JNE (Jump if Not Equal):**_
+
+Salta cuando el valor no es igual.
+
+_**JNZ (Jump if Not Zero):**_
+
+Salta cuando el valor no es cero.
+
+_**JG (Jump if Greater):**_
+
+Salta cuando el valor es mayor, su condición es equivalente al salto JNLE (Jump if Not Less or Equal).
+
+_**JGE (Jump if Greater or Equal):**_
+
+Salta cuando el valor es mayor o igual, su condición es equivalente al salto JNL (Jump if Not Less).
+
+**_JL (Jump if Less):_**
+
+Salta cuando el valor es menor, su condición es equivalente al salto JNGE (Jump if Not Greater or Equal).
+
+_**JLE (Jump if Less or Equal):**_
+
+Salta cuando el valor es menor o igual, su condición es equivalente al salto JNG (Jump if Not Greater).
+
+**_Ejemplo:_**
+
+Salto:  Etiqueta a la que se hará referencia para el salto condicional.
+CMP al, bl: Comparación entre el valor almacenado en al y el almacenado en bl.
+JG Salto: Instrucción que indica que el flujo del programa continuara desde la ubicación de la etiqueta Salto si el valor de al es mayor al de bl.
+
 # 2.6 Ciclos condicionales
 # 2.7 Incremento y decremento
 # 2.8 Captura de cadenas con formato
