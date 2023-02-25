@@ -1,19 +1,38 @@
 # PRACTICA 3
 ## Resumen
+en esta practica se realizo un programa que se encargara de hacer una  suma de dos dígitos en lenguaje ensamblador 
 ## Objetivo
-## Introducción
+Realizar la suma de 2 números analizando el código para entender el comportamiento del programa y como interactúa con los recursos de la pc
+En esta practica se desarrollo el programa con la ayuda del profesor siguiendo instrucción por instrucción y saber como se comportaba y lo que hace cada palabra reservada que se utilizaron 
 ## Metodología
+iniciamos en la sección de datos el cual se definió una variable que se llama **resultado **y tiene un 0 de valor y con un salto de linea 
+
+Nos pasamos en la sección de **.text** en esta es donde se le dice al sistema que aquí va a empezar el programa, empezamos por guardar los valores de la suma y convertimos el resultado a un valor ASCII sumando 48  (el código ASCII para el carácter '0') y se guarda en la variable 'resultado'.
+
+se llama al sistema la función **write** para imprimir el valor resultante y ya por ultimo tenemos que poner el bloque de código para salir del sistema
+
+![image](https://user-images.githubusercontent.com/111895528/221339433-45d685a9-4cef-48ac-ac2b-b502a3be6e57.png)
+
+
 ## Resultados
+En esta practica se logro el objetivo de realizar la suma de 2 dígitos y su ejecución se realizo correctamente y sin ninguna complicación
+
+![image](https://user-images.githubusercontent.com/111895528/221339244-e0ac03a5-3997-4647-a167-0e183625b539.png)
+
 ## Análisis
+Al momento de ir analizando cada parte del código se facilito su entendimiento y como es su funcionamiento al realizar una suma
+
 ##Conclusiones
+
 ##Referencias
-Vasquez, J. (2021, 13 diciembre). ¿Ensamblador?, ¿Lenguaje maquina?, Escribiendo un Hola mundo 🔥. Medium. https://jimmyvazz.medium.com/ensamblador-lenguaje-maquina-escribiendo-un-hola-mundo-beafd9848576
+colaboradores de Wikipedia. (2022, 26 noviembre). Lenguaje ensamblador. Wikipedia, la enciclopedia libre. https://es.wikipedia.org/wiki/Lenguaje_ensamblador
 
-Laureano, A. (2019, 30 enero). Tarea 1: Hola Mundo en Lenguaje Ensamblador. https://pythonambrocioisaias.blogspot.com/2019/01/emu8086-turbo-assambler-selecciona-la.html
+Programación en lenguaje ensamblador/Primeros conceptos - Wikilibros. (s. f.). https://es.wikibooks.org/wiki/Programaci%C3%B3n_en_lenguaje_ensamblador/Primeros_conceptos
+
+Suma y resta en lenguaje ensamblador. (2013, 8 junio). Cursos gratis. https://conocimientosweb.net/dcmt/ficha5435.html
 
 
 
-en esta practica se realizo un programa en lenguaje de ensamblador que se encargara de la suma de 2 números
 # PRACTICA 2
 ## Resumen
 Basándonos en el código ya echo el cual  imprime la cadena **"hola mundo"** , vamos a investigar cada parte de  este código para ver su funcionamiento y poder observar lo importante da cada palabra y el por que debe de estar presente 
