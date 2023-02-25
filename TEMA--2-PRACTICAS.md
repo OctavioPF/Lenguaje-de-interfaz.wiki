@@ -1,5 +1,19 @@
+# PRACTICA 3
+## Resumen
+## Objetivo
+## Introducción
+## Metodología
+## Resultados
+## Análisis
+##Conclusiones
+##Referencias
+Vasquez, J. (2021, 13 diciembre). ¿Ensamblador?, ¿Lenguaje maquina?, Escribiendo un Hola mundo 🔥. Medium. https://jimmyvazz.medium.com/ensamblador-lenguaje-maquina-escribiendo-un-hola-mundo-beafd9848576
+
+Laureano, A. (2019, 30 enero). Tarea 1: Hola Mundo en Lenguaje Ensamblador. https://pythonambrocioisaias.blogspot.com/2019/01/emu8086-turbo-assambler-selecciona-la.html
 
 
+
+en esta practica se realizo un programa en lenguaje de ensamblador que se encargara de la suma de 2 números
 # PRACTICA 2
 ## Resumen
 Basándonos en el código ya echo el cual  imprime la cadena **"hola mundo"** , vamos a investigar cada parte de  este código para ver su funcionamiento y poder observar lo importante da cada palabra y el por que debe de estar presente 
@@ -56,4 +70,31 @@ Vasquez, J. (2021, 13 diciembre). ¿Ensamblador?, ¿Lenguaje maquina?, Escribien
 
 Laureano, A. (2019, 30 enero). Tarea 1: Hola Mundo en Lenguaje Ensamblador. https://pythonambrocioisaias.blogspot.com/2019/01/emu8086-turbo-assambler-selecciona-la.html
 
+# PRACTICA 4
+## Resumen
+## Objetivo
+## Introducción
+## Metodología
+## Resultados
+## Análisis
+##Conclusiones
+##Referencias
 
+# PRACTICA 5
+## Resumen
+## Objetivo
+## Introducción
+## Metodología
+## Resultados
+## Análisis
+##Conclusiones
+##Referencias
+# PRACTICA 6
+## Resumen
+## Objetivo
+## Introducción
+## Metodología
+## Resultados
+## Análisis
+##Conclusiones
+##Referencias
