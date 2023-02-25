@@ -98,19 +98,69 @@ En esta practica se realizo un programa que es la resta de dos numero el cual es
 ## Introducción
 En esta practica se realiza una resta de dos números estos se encuentran 
 ## Metodología
+
+La carga de valores en los registros se realiza mediante la instrucción "mov", que significa "mover", se cargan los valores que se encuentran en las direcciones de memoria "A" y "B" en los registros "eax" y "ebx".
+
+Una vez que se han cargado los valores en los registros adecuados, podemos realizar la operación de resta. La instrucción para restar es "sub", que significa "restar".
+
+se resta el valor en el registro "ebx" del valor en el registro "eax" y se almacena el resultado en el registro "eax".
+
+Finalmente, se guarda el resultado en la dirección de memoria deseada mediante la instrucción "mov". Es importante mencionar que la dirección de memoria debe estar correctamente alineada para el tamaño de los datos que se van a almacenar.
+Para entender mucho mejor el código se agregaron comentarios para su entendimiento
+
+![image](https://user-images.githubusercontent.com/111895528/221366680-54fcdc38-ca90-4966-93c7-a6cec0a2898b.png)
+
 ## Resultados
+Los Resultados obtenidos son los que se esperaron al compilar y ejecutar el programa se obtiene el valor  que se esperaba obtener 
+
+![image](https://user-images.githubusercontent.com/111895528/221366858-4dcf6b99-e283-46c0-8bc2-8b3da22da6f1.png)
+
 ## Análisis
+
+SE utilizo el programa para realizar la resta de un 8 menos 1 esto es muy parecido a la practica anterior lo que cambia es la palabra  que se reserva para realizar la operación
+
 ## Conclusiones
+
+la resta en lenguaje ensamblador en Linux es un proceso detallado que implica cargar los valores que se van a restar en los registros adecuados, realizar la operación de resta utilizando la instrucción **"sub"**, y guardar el resultado en la dirección de memoria deseada utilizando la instrucción **"mov"**
+
 ## Referencias
+
+Ensamblador - restar en ensamblador. (s. f.). https://www.lawebdelprogramador.com/foros/Ensamblador/649100-restar-en-ensamblador.html
+
+suma,resta,multiplica,divide. (s. f.). http://mis-algoritmos.com/ejemplos/asm-284.html
 
 # PRACTICA 5
 ## Resumen
+En esta practica se realiza la multiplicación entre dos números, obteniendo de esta forma el resultado en la consola. Es un programa similar a las prácticas de suma y resta, sin embargo  la multiplicación se realiza utilizando la instrucción **mul**, que multiplica dos valores y almacena el resultado en un registro 
 ## Objetivo
+Realizar una multiplicación de 2 números en lenguaje ensamblador en Linux 
 ## Introducción
+En esta practica la cual es parecida a las anteriores se debe de hacer una operación que es la multiplicación de 2 números se debe de tener en cuenta que se puede  realizar una multiplicación en ensamblador utilizando la instrucción mul. 
+
 ## Metodología
+ La sección ".bss" se utiliza para definir variables no inicializadas aqui definimos una región de memoria reservada para almacenar una variable llamada "resultado", con un tamaño de 1 byte
+
+En la seccion **.text** como ya se sabe es donde inician las instrucciones como en practicas anteriores se toma los dos valores y se guardan
+
+ después se realiza la multiplicación entre los valores almacenados en los registros AX y CX. El resultado se almacena en los registros
+
+lo siguiente a realizar es agregar el valor ASCII de '0' al resultado en el registro AX para convertirlo en un carácter. El valor ASCII de '0' es 48 en decimaly se debe de mover el valor del registro AX al byte reservado en la sección BSS llamado "resultado". 
+y ya por ultimo debemos de escribir el bloque de codigo para imprimir 
+y le decimos al sistema que la salida sea correcta del programa 
+
+![image](https://user-images.githubusercontent.com/111895528/221367920-71da548f-f44f-427d-91b5-3f0b5822e008.png)
+
 ## Resultados
+al compilar y ejecutar esta practica no ase mostraron errores y se llego al resultado que se quería llegar  
+
+![image](https://user-images.githubusercontent.com/111895528/221368441-fb117c89-5563-412b-9025-08216f5446f5.png)
+
 ## Análisis
+se realiza la multiplicación de dos valores, 3 y 2, y se muestra el resultado por pantalla.
+el programa realiza una simple operación de multiplicación en ensamblador, convierte el resultado en un carácter ASCII y lo muestra en la salida estándar. Finalmente, el programa sale sin errores.
+
 ##Conclusiones
+En conclusión, este programa muestra cómo realizar una operación de multiplicación simple, cómo convertir el resultado en un carácter ASCII y cómo imprimirlo en la salida estándar. Además, también muestra cómo salir correctamente del programa. Es un buen ejemplo para entender los conceptos básicos de la programación en ensamblador y su relación con el sistema operativo.
 ##Referencias
 # PRACTICA 6
 ## Resumen
