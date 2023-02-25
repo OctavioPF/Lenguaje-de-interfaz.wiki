@@ -1,16 +1,5 @@
 
 
-# PRACTICA 4
-## Resumen
-## Objetivo
-## Introducción
-## Metodología
-## Resultados
-## Análisis
-## Conclusiones
-## Referencias
-
-
 # PRACTICA 2
 ## Resumen
 Basándonos en el código ya echo el cual  imprime la cadena **"hola mundo"** , vamos a investigar cada parte de  este código para ver su funcionamiento y poder observar lo importante da cada palabra y el por que debe de estar presente 
@@ -99,6 +88,20 @@ colaboradores de Wikipedia. (2022, 26 noviembre). Lenguaje ensamblador. Wikipedi
 Programación en lenguaje ensamblador/Primeros conceptos - Wikilibros. (s. f.). https://es.wikibooks.org/wiki/Programaci%C3%B3n_en_lenguaje_ensamblador/Primeros_conceptos
 
 Suma y resta en lenguaje ensamblador. (2013, 8 junio). Cursos gratis. https://conocimientosweb.net/dcmt/ficha5435.html
+
+
+# PRACTICA 4
+## Resumen
+En esta practica se realizo un programa que es la resta de dos numero el cual es el 8 y el 1 como resultado debe de dar 7 
+## Objetivo
+ Realizar la resta que de como resultado un valor  e imprimirlo en pantalla
+## Introducción
+En esta practica se realiza una resta de dos números estos se encuentran 
+## Metodología
+## Resultados
+## Análisis
+## Conclusiones
+## Referencias
 
 # PRACTICA 5
 ## Resumen
