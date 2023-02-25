@@ -159,15 +159,39 @@ al compilar y ejecutar esta practica no ase mostraron errores y se llego al resu
 se realiza la multiplicación de dos valores, 3 y 2, y se muestra el resultado por pantalla.
 el programa realiza una simple operación de multiplicación en ensamblador, convierte el resultado en un carácter ASCII y lo muestra en la salida estándar. Finalmente, el programa sale sin errores.
 
-##Conclusiones
+## Conclusiones
+
 En conclusión, este programa muestra cómo realizar una operación de multiplicación simple, cómo convertir el resultado en un carácter ASCII y cómo imprimirlo en la salida estándar. Además, también muestra cómo salir correctamente del programa. Es un buen ejemplo para entender los conceptos básicos de la programación en ensamblador y su relación con el sistema operativo.
 ##Referencias
+
 # PRACTICA 6
 ## Resumen
+El código primero reserva un byte en la sección ".bss" para almacenar el resultado de la división. Luego, en la sección ".text", los valores se cargan en los registros necesarios antes de realizar la división. El resultado se convierte a ASCII y se almacena en la variable "resultado". Luego se imprime el resultado en la pantalla usando la llamada al sistema "write". Finalmente, el programa sale usando la llamada al sistema para salir
+
+
 ## Objetivo
+Realizar un programa en ensamblador  que realice la división de 2 números e imprima el resultado 
+
 ## Introducción
+programa en lenguaje ensamblador que divide dos números y muestra el resultado en la pantalla. Este programa utiliza las instrucciones básicas de ensamblador, como cargar valores en los registros, realizar operaciones aritméticas y realizar llamadas al sistema para imprimir en pantalla y salir del programa.
+
 ## Metodología
+ La sección ".bss" se utiliza para definir variables no inicializadas aquí definimos una región de memoria reservada para almacenar una variable llamada "resultado", con un tamaño de 1 byte
+
+En la sección **.text** como ya se sabe es donde inician las instrucciones como en practicas anteriores se toma los dos valores y se guardan
+
+ después se realiza la división entre los valores almacenados en los registros. El resultado se almacena en los registros
+
+lo siguiente a realizar es agregar el valor ASCII de '0' al resultado en el registro AX para convertirlo en un carácter. El valor ASCII de '0' es 48 en decimal se debe de mover el valor del registro AX al byte reservado en la sección BSS llamado "resultado". 
+y ya por ultimo debemos de escribir el bloque de código para imprimir 
+y le decimos al sistema que la salida sea correcta del programa 
+
+![image](https://user-images.githubusercontent.com/111895528/221369435-af26f040-a81e-4227-9425-a7be9dea4503.png)
+
+
 ## Resultados
+![image](https://user-images.githubusercontent.com/111895528/221369561-8c0327f5-ff4c-4060-b6cb-01485dfb0144.png)
+
 ## Análisis
 ##Conclusiones
 ##Referencias
