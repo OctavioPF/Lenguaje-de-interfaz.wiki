@@ -162,7 +162,13 @@ el programa realiza una simple operación de multiplicación en ensamblador, con
 ## Conclusiones
 
 En conclusión, este programa muestra cómo realizar una operación de multiplicación simple, cómo convertir el resultado en un carácter ASCII y cómo imprimirlo en la salida estándar. Además, también muestra cómo salir correctamente del programa. Es un buen ejemplo para entender los conceptos básicos de la programación en ensamblador y su relación con el sistema operativo.
-##Referencias
+## Referencias
+
+Multiplicación en lenguaje ensamblador. (2013, 11 julio). Cursos gratis. https://conocimientosweb.net/dcmt/ficha17058.html
+
+Ensamblador - UNA SIMPLE MULTIPLICACION. (s. f.). https://www.lawebdelprogramador.com/foros/Ensamblador/16757-UNA-SIMPLE-MULTIPLICACION.html
+
+J. (s. f.-a). Operaciones Aritméticas en Assembler con emu8086. CodeMyN. https://codemyn.blogspot.com/2017/09/operaciones-aritmeticas-en-assembler.html
 
 # PRACTICA 6
 ## Resumen
@@ -190,8 +196,20 @@ y le decimos al sistema que la salida sea correcta del programa
 
 
 ## Resultados
+Como se espero los resultados que se obtuvieron son los correctos ya que se realizo la división de 2 números que era 2 entre 8 y debe de dar 4 
+
 ![image](https://user-images.githubusercontent.com/111895528/221369561-8c0327f5-ff4c-4060-b6cb-01485dfb0144.png)
 
 ## Análisis
-##Conclusiones
-##Referencias
+Este código es un ejemplo simple de cómo trabajar con operaciones aritméticas básicas en este caso es la división  en ensamblador y cómo imprimir valores en la pantalla utilizando llamadas al sistema.
+
+
+## Conclusiones
+En conclusión, este programa muestra cómo realizar una operación de división simple, cómo convertir el resultado en un carácter ASCII y cómo imprimirlo en la salida estándar. Además, también muestra cómo salir correctamente del programa. Es un buen ejemplo para entender los conceptos básicos de la programación en ensamblador 
+## Referencias
+
+Maldonado, G., & Perfil, V. T. M. (s. f.). 1. División en lenguaje ensamblador. https://linterfazgmo.blogspot.com/2019/02/1-division.html
+
+¿Como dividir en lenguaje ensamblador? (2018, 27 diciembre). Stack Overflow en español. https://es.stackoverflow.com/questions/225866/como-dividir-en-lenguaje-ensamblador
+
+
