@@ -159,3 +159,98 @@ CMP al, bl: Comparación entre el valor almacenado en al y el almacenado en bl.
 JG Salto: Instrucción que indica que el flujo del programa continuara desde la ubicación de la etiqueta Salto si el valor de al es mayor al de bl.
 
 
+
+
+# 2.6 Ciclos condicionales
+
+Dentro de la programación existen ocasiones en la que es necesario ejecutar una misma instrucción un cierto número de veces, el cual no siempre es conocido por el programador o puede cambiar durante la ejecución del programa, para lo que existen los ciclos condicionales, los cuales una vez se cumpla la condición que tienen establecida, dejaran de ejecutarse como ciclo y permitirán que el programa continúe con su flujo normal.
+
+En ensamblador no existen de forma predefinida estos ciclos, pero pueden crearse haciendo uso de los saltos incondicionales, generando ciclos que se repetirán hasta que se cumpla la condición definida por el programador.
+
+_**Ejemplo:**_
+
+* **mov al, 0:**Asigna el valor cero al registro al.
+* **ciclo:** Etiqueta a la que se hará referencia para el ciclo condicional.
+* **INC al:** Aumenta en 1 el valor del registro al.
+* **CMP al, bl :** Comparación entre el valor almacenado en al y el almacenado en bl.
+* **JL ciclo:** Instrucción que indica que el flujo del programa continuara desde la ubicación de la etiqueta ciclo si el valor de al es menor al de bl.
+
+# 2.7 Incremento y decremento
+
+En ensamblador existen dos instrucciones que cumplen con el propósito de aumentar o reducir el valor contenido dentro de un registro.
+
+_**INC:**_
+Incrementa en uno el valor contenido dentro del registro que se le dé como parámetro.
+
+_**INC al: **_Aumenta en 1 el valor del registro al.
+
+_**DEC:**_
+Reduce en uno el valor contenido dentro del registro que se le dé como parámetro.
+
+_**DEC al:**_ Reduce en 1 el valor del registro al.
+
+# 2.8 Captura de cadenas con formato
+
+El capturar cadenas con formato permite el movimiento, comparación o búsqueda rápida entre bloques de datos, las instrucciones son las siguientes:
+
+* _**MOVC:**_
+Esta instrucción permite transferir un carácter de una cadena.
+
+* _**MOVW:**_
+Esta instrucción permite transferir una palabra de una cadena.
+
+* _**CMPC:**_
+Este comando es utilizado para comparar un carácter de una cadena.
+
+* _**CMPW:**_
+Esta instrucción es utilizada para comparar una palabra de una cadena.
+
+* _**SCAC:**_
+Esta instrucción permite buscar un carácter de una cadena.
+
+* _**SCAW:**_
+Esta instrucción se utiliza para buscar una palabra de una cadena.
+
+* _**LODC:**_
+Esta instrucción permite cargar un carácter de una cadena.
+
+* _**LODW:**_
+Esta instrucción es utilizada para cargar una palabra de una cadena.
+
+* _**STOC:**_
+Esta instrucción permite guardar un carácter de una cadena.
+
+* _**STOW:**_
+Esta instrucción es utilizada para guardar  una palabra de una cadena.
+
+# 2.9 Instrucciones aritméticas
+
+Dentro de ensamblador se pueden llevar a cabo las 4 instrucciones aritméticas básicas, cada una de ellas cuenta con su propia función:
+
+_**Instrucción de Suma ADD:**_
+
+Suma los operandos que se le dan y guarda el resultado en el primer operando.
+
+**Ejemplo**
+
+_**ADD al, bl:**_ Suma los valores guardados en los registros al y bl, almacenando el resultado en al.
+
+_**Instrucción de Resta SUB:**_
+Resta el primer operando al segundo y almacena el resultado en el primero.
+
+**Ejemplo:**
+
+**_SUB al, bl:_** Resta el valor de AL al de BL y almacena el resultado en AL.
+Instrucción de multiplicación MUL:
+
+Multiplica el contenido del acumulador por el operando, a diferencia de los métodos anteriores, solo es necesario indicar el valor por el que se multiplicará, ya que el resultado siempre es almacenado en el registro AX.
+
+**Ejemplo:**
+_**MUL DX:**_ Multiplica el valor del registro acumulador (AX) por el de DX.
+Instrucción de división DIV:
+
+Divide un numero contenido en el acumulador entre el operando fuente, el cociente se guarda en _AL_ o _AX_ y el resto en _AH _ o _DX_ según el operando sea byte o palabra respectivamente. Es necesario que _DX_ o _AH_ sean cero antes de la operación por lo que es necesario utilizar el ajuste de división antes del la instrucción DIV.
+
+
+
+# 2.10 Manipulación de la pila
