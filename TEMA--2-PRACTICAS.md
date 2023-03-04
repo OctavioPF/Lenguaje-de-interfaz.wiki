@@ -218,8 +218,6 @@ Maldonado, G., & Perfil, V. T. M. (s. f.). 1. División en lenguaje ensamblador
 # PRACTICA 7
 ## Resumen
 
-
-
 ## Objetivo
 Realizar un programa en ensamblador  que realice **Desplazamiento** a la izquierda
 
@@ -236,5 +234,63 @@ programa en lenguaje ensamblador que realiza un desplazamiento hacia la izquierd
 
 ## Referencias
 
+
+# PRACTICA 8
+## Resumen
+
+## Objetivo
+Realizar un programa en ensamblador  que realice **Desplazamiento** a la derecha
+
+## Introducción
+programa en lenguaje ensamblador que realiza un desplazamiento hacia la izquierda. Este programa utiliza la instruccion básica
+## Metodología
+ 
+## Resultados
+
+## Análisis
+
+## Conclusiones
+
+## Referencias
+
+
+# PRACTICA 9
+## Resumen
+
+## Objetivo
+Realizar un programa en ensamblador  que realice **Rotacion** a la izquierda
+
+## Introducción
+programa en lenguaje ensamblador que realiza un desplazamiento hacia la izquierda. Este programa utiliza la instruccion básica
+## Metodología
+ 
+## Resultados
+
+## Análisis
+
+
+## Conclusiones
+
+## Referencias
+
+
+# PRACTICA 10
+## Resumen
+
+## Objetivo
+Realizar un programa en ensamblador  que realice **Rotacion** a la derecha
+
+## Introducción
+programa en lenguaje ensamblador que realiza un desplazamiento hacia la izquierda. Este programa utiliza la instruccion básica
+## Metodología
+ 
+## Resultados
+
+## Análisis
+
+
+## Conclusiones
+
+## Referencias
 
 
