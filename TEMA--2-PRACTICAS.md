@@ -213,3 +213,28 @@ Maldonado, G., & Perfil, V. T. M. (s. f.). 1. División en lenguaje ensamblador
 ¿Como dividir en lenguaje ensamblador? (2018, 27 diciembre). Stack Overflow en español. https://es.stackoverflow.com/questions/225866/como-dividir-en-lenguaje-ensamblador
 
 
+*************************************************************************************************************************************
+
+# PRACTICA 7
+## Resumen
+
+
+
+## Objetivo
+Realizar un programa en ensamblador  que realice **Desplazamiento** a la izquierda
+
+## Introducción
+programa en lenguaje ensamblador que realiza un desplazamiento hacia la izquierda. Este programa utiliza la instruccion básica
+## Metodología
+ 
+## Resultados
+
+## Análisis
+
+
+## Conclusiones
+
+## Referencias
+
+
+
