@@ -217,22 +217,34 @@ Maldonado, G., & Perfil, V. T. M. (s. f.). 1. División en lenguaje ensamblador
 
 # PRACTICA 7
 ## Resumen
-
-## Objetivo
-Realizar un programa en ensamblador  que realice **Desplazamiento** a la izquierda
+En esta practica se realizo un desplazar un bit hacia el lado  izquierdo una cantidad determinada esto nos ayuda a visualizar como es su comportamiento al momento de realizar un desplazamiento y muestra el resultado en la consola 
 
 ## Introducción
-programa en lenguaje ensamblador que realiza un desplazamiento hacia la izquierda. Este programa utiliza la instruccion básica
+Este programa en lenguaje ensamblador que realiza un desplazamiento hacia la izquierda se puede definir como que se utiliza para desplazar los bits de un registro a una memoria hacia la izquierda
+
 ## Metodología
  
-## Resultados
+Las palabra reservada la cual es para realizar el desplazamiento a ala izquierda es **shl** el cual se debe debe de aclarar  que esta es una multiplicación por 10 en binario se multiplica por 2 un ejemplo el cual fue el que se utilizo es el valor 1010 el cual al realizar el desplazamiento hacia la izquierda da como resultado el valor de 10100
+
+
+mediante el código que fue realizado se tuvo que guardar el valor de 2 que se guardo en ebx después en este mismo registro se utiliza ola palabra  que hace el desplazamiento a la izq. y lo ultimo que se debe de hacer es realizar una impresión del valor y salir correctamente del programa
+![image](https://user-images.githubusercontent.com/111895528/222917943-001544b8-212a-436a-ae24-aba7ca07b320.png)
+## Resultado
+Como se observa el resultado que imprime es el 4 como anteriormente se deijo el desplazamiento a la izq. es una multiplicacion el dato inicial es un 2 por lo tanto es correcto su funcionamiento
+
+![image](https://user-images.githubusercontent.com/111895528/222918391-592e251a-34c6-4135-85d3-1f7476e1cd60.png)
+
 
 ## Análisis
-
+Este es conocido como **_shift left_** como se observo necesita 2 datos para funcionar el cual es el el valor que se desea desplazar y el valor que diga cuantos desplazamientos dará
 
 ## Conclusiones
+este es de gran ayuda en varias aplicaciones como la división y multiplicación por potencias de 2 
 
 ## Referencias
+T. (2023, 3 marzo). Operadores de desplazamiento a la izquierda y a la derecha (' ’). https://learn.microsoft.com/es-es/cpp/cpp/left-shift-and-right-shift-operators-input-and-output?view=msvc-170
+
+Instrucciones de Desplazamiento, Rotación y Adeudos. (s. f.). http://hernandez-gonzalez-lenguajes.blogspot.com/2013/10/instrucciones-de-desplazamiento.html
 
 
 # PRACTICA 8
@@ -243,12 +255,17 @@ Realizar un programa en ensamblador  que realice **Desplazamiento** a la derecha
 
 ## Introducción
 programa en lenguaje ensamblador que realiza un desplazamiento hacia la izquierda. Este programa utiliza la instruccion básica
+
+
 ## Metodología
- 
+ ![image](https://user-images.githubusercontent.com/111895528/222918921-8e133c4b-6f45-4ed5-82f8-86acd4894870.png)
 ## Resultados
+![image](https://user-images.githubusercontent.com/111895528/222919008-376dd764-4411-4a26-9c10-ec60d18ffb7f.png)
 
 ## Análisis
-
+como en la practica pasada se necesita que tenga 2 datos para realizar el desplazamiento a la derecha.
+Estos valores era el 8 el cual es el valor que se le va a realizar el desplazamiento y el otro valor es el 1 el cual son los desplazamientos a realizar
+como resultado da 4 por que se realiza una división con múltiplo de 2 por lo tanto el resultado es correcto
 ## Conclusiones
 
 ## Referencias
