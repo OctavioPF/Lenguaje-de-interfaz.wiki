@@ -269,6 +269,9 @@ como resultado da 4 por que se realiza una división con múltiplo de 2 por lo t
 ## Conclusiones
 
 ## Referencias
+T. (2023, 3 marzo). Operadores de desplazamiento a la izquierda y a la derecha (' ’). https://learn.microsoft.com/es-es/cpp/cpp/left-shift-and-right-shift-operators-input-and-output?view=msvc-170
+
+Instrucciones de Desplazamiento, Rotación y Adeudos. (s. f.). http://hernandez-gonzalez-lenguajes.blogspot.com/2013/10/instrucciones-de-desplazamiento.html
 
 
 # PRACTICA 9
@@ -278,14 +281,17 @@ como resultado da 4 por que se realiza una división con múltiplo de 2 por lo t
 Realizar un programa en ensamblador  que realice **Rotacion** a la izquierda
 
 ## Introducción
-programa en lenguaje ensamblador que realiza un desplazamiento hacia la izquierda. Este programa utiliza la instruccion básica
+programa en lenguaje ensamblador que realiza un rotacion hacia la izquierda. Este programa utiliza la instruccion básica rol
 ## Metodología
  
+![image](https://user-images.githubusercontent.com/111895528/222919308-bff2dfd3-a11c-4f1d-baae-0b18cfeb66fe.png)
+
 ## Resultados
+![image](https://user-images.githubusercontent.com/111895528/222919534-afc1ee88-6352-4a5d-99c6-ea75cbe6b2ca.png)
 
 ## Análisis
 
-
+El resultado es un poco confuso de explicar como es que llega a ese resultado lo que realiza es convertir el numero a binario en este caso es el 128 y como realiza una rotación a la izquierda el valor cambia de posición hacia el otro lado por lo tanto al convertirlo a decimal el resultado da 1
 ## Conclusiones
 
 ## Referencias
@@ -298,13 +304,18 @@ programa en lenguaje ensamblador que realiza un desplazamiento hacia la izquierd
 Realizar un programa en ensamblador  que realice **Rotacion** a la derecha
 
 ## Introducción
-programa en lenguaje ensamblador que realiza un desplazamiento hacia la izquierda. Este programa utiliza la instruccion básica
+programa en lenguaje ensamblador que realiza un rotación hacia la izquierda. Este programa utiliza la instrucción básica
 ## Metodología
  
+![image](https://user-images.githubusercontent.com/111895528/222920205-1516e4f5-995d-44cd-a522-7967b40aea59.png)
+
 ## Resultados
+![image](https://user-images.githubusercontent.com/111895528/222920268-5cd2beb6-a1e9-4545-8504-58539dbb4aaf.png)
 
 ## Análisis
+Como en la practica anterior de rotación as la izquierda se usan los mismos valores funciona igual que la rotación anterior sin embargo este lo realiza a la derecha esto hace que el resultado sea p investigando un poco mas se encontró que eso se debe a el **flag de pariedad** lo puede estar afectando 
 
+significa que el resultado de la rotación tiene un número par de unos en su representación binaria. Si el valor de PF está establecido en "I" (impar), significa que el resultado de la rotación tiene un número impar de unos en su representación binaria.
 
 ## Conclusiones
 
