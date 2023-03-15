@@ -296,3 +296,50 @@ _Entre las instrucciones lógicas más comunes se encuentran:_
 **XOR:** esta instrucción realiza una operación lógica XOR bit a bit entre dos valores. Si los valores son diferentes, el resultado es 1, de lo contrario, el resultado es 0.
 
 Estas instrucciones son fundamentales en la programación de sistemas y en la programación de microcontroladores, ya que permiten tomar decisiones y realizar operaciones lógicas sobre los datos que se manejan.
+
+
+# 2.13  Desplazamiento y rotación
+
+El desplazamiento y la rotación son dos conceptos importantes en la geometría y en la física que describen el movimiento de objetos en el espacio.
+
+El desplazamiento se refiere al cambio en la posición de un objeto desde un punto de partida hasta un punto final. Se puede medir en términos de distancia y dirección, y se expresa típicamente como un vector. Por ejemplo, si un objeto se mueve desde el punto A al punto B, su desplazamiento sería la distancia entre los dos puntos y la dirección desde A hacia B.
+
+La rotación, por otro lado, se refiere al cambio en la orientación de un objeto alrededor de un eje de rotación. En una rotación, cada punto del objeto describe una trayectoria circular alrededor del eje de rotación. La rotación se mide en términos de ángulo y dirección, y también se puede expresar como un vector. Por ejemplo, si un objeto gira 90 grados en sentido horario alrededor de un eje de rotación, su rotación se describe como un ángulo de 90 grados en la dirección horaria.
+
+Tanto el desplazamiento como la rotación son importantes para comprender el movimiento de objetos en el espacio, y se utilizan en una variedad de aplicaciones, desde la física y la ingeniería hasta la animación por ordenador y los videojuegos.
+
+# 2.14 Obtención de una cadena con la representación hexadecimal
+
+La representación hexadecimal utiliza una base de 16 en lugar de una base de 2 como en la representación binaria. En la representación hexadecimal, cada dígito puede tomar uno de los 16 valores posibles, que van desde 0 a 9 y de A a F. Cada grupo de cuatro bits de un valor binario se representa con un solo dígito hexadecimal. Por ejemplo, el número binario 10101101 se puede representar como AD en formato hexadecimal.
+
+Para obtener una cadena con la representación hexadecimal de un valor en un programa de lenguaje ensamblador, se pueden utilizar las instrucciones de desplazamiento y máscaras de bits para separar cada grupo de cuatro bits en el valor y luego convertirlo en su equivalente hexadecimal
+
+# 2.15 Captura y almacenamiento de datos numéricos
+
+La captura y almacenamiento de datos numéricos se refiere a la recopilación y registro de información numérica en un sistema de almacenamiento de datos. Esto puede ser realizado de varias formas, dependiendo de la naturaleza de los datos y de los requerimientos específicos de la aplicación.
+
+Una forma común de capturar datos numéricos es mediante la entrada manual de los datos en un formulario o en una hoja de cálculo. Este enfoque es útil para pequeñas cantidades de datos o cuando se requiere una revisión manual de la información ingresada. Sin embargo, la entrada manual puede ser propensa a errores y es laboriosa para grandes cantidades de datos.
+
+Otra forma de capturar datos numéricos es mediante el uso de dispositivos electrónicos, como lectores de códigos de barras, sensores y dispositivos de medición. Estos dispositivos pueden capturar datos numéricos automáticamente, lo que reduce el riesgo de errores y aumenta la velocidad de captura de datos.
+
+Una vez que se han capturado los datos numéricos, es importante almacenarlos de manera adecuada. Esto puede implicar el uso de bases de datos, hojas de cálculo o sistemas de gestión de información especializados. El objetivo es almacenar los datos de manera que puedan ser fácilmente accesibles, recuperados y analizados en el futuro.
+
+
+# 2.16 Operaciones básicas sobre archivos de disco
+
+
+Las operaciones básicas sobre archivos de disco son:
+
+**Crear un archivo:** Para crear un archivo, se necesita un nombre de archivo válido y una ubicación en la que se pueda guardar el archivo. Puede hacerse utilizando cualquier lenguaje de programación que soporte operaciones de archivo, como C, C++, Java, Python, etc.
+
+**Abrir un archivo:** Para abrir un archivo, se necesita el nombre del archivo y la ubicación en la que se encuentra almacenado. Una vez abierto, se pueden realizar varias operaciones, como leer, escribir y actualizar el archivo.
+
+**Leer un archivo:** Para leer un archivo, se necesita abrir el archivo y utilizar una función de lectura para leer el contenido del archivo. La función de lectura puede ser específica del lenguaje de programación utilizado.
+
+**Escribir en un archivo:** Para escribir en un archivo, se necesita abrir el archivo y utilizar una función de escritura para escribir el contenido en el archivo. La función de escritura también puede ser específica del lenguaje de programación utilizado.
+
+**Actualizar un archivo:** Para actualizar un archivo, se necesita abrir el archivo en modo de actualización y utilizar una función de escritura para actualizar el contenido del archivo.
+
+**Cerrar un archivo:** Para cerrar un archivo, se necesita utilizar una función de cierre de archivo. Es importante cerrar el archivo después de terminar de leer, escribir o actualizar el archivo.
+
+**Eliminar un archivo:** Para eliminar un archivo, se necesita utilizar una función de eliminación de archivo. La eliminación de un archivo puede ser irreversible, por lo que es importante asegurarse de que se está eliminando el archivo correcto antes de realizar la operación.
