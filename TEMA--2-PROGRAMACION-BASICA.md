@@ -254,3 +254,45 @@ Divide un numero contenido en el acumulador entre el operando fuente, el cocient
 
 
 # 2.10 Manipulación de la pila
+
+La manipulación de la pila se refiere a las operaciones que se pueden realizar en una estructura de datos de pila. Una pila es una estructura de datos lineal que sigue el principio LIFO (Last In First Out), lo que significa que el último elemento que se agrega a la pila es el primero en salir.
+
+Las operaciones básicas de manipulación de la pila son:
+
+**Push:** Agregar un elemento a la pila. Este elemento se coloca en la parte superior de la pila.
+
+**Pop:** Eliminar el elemento superior de la pila y devolver su valor.
+
+**Peek:** Devolver el valor del elemento superior de la pila sin eliminarlo.
+
+**isEmpty:** Comprobar si la pila está vacía.
+
+**isFull:** Comprobar si la pila está llena.
+
+Estas operaciones se utilizan para agregar, eliminar y acceder a los elementos de la pila. La manipulación de la pila se utiliza en una variedad de aplicaciones, como el análisis sintáctico de lenguajes de programación, el manejo de llamadas de función en la memoria de la computadora y en el procesamiento de imágenes y sonido.
+
+# 2.11 Obtención de cadena con representación decimal
+
+
+El tema de Obtención de cadena con representación decimal en lenguaje ensamblador se refiere a la técnica para convertir un número entero en una cadena de caracteres que representan su valor en formato decimal. Esta técnica es muy común en la programación de bajo nivel, y es necesaria para mostrar valores numéricos en formato legible para el usuario en interfaces de usuario y en registros de archivo de registro.
+
+En lenguaje ensamblador, la obtención de cadena con representación decimal se logra a través de una serie de operaciones aritméticas y de conversión de datos. El algoritmo típico consiste en dividir el número por 10 repetidamente y almacenar el resto de cada división en una variable de caracteres. Luego, los caracteres se invierten y se convierten en una cadena que representa el número en formato decimal.
+
+El proceso comienza dividiendo el número original por 10 para obtener el primer dígito del número. Luego, el resto de la división se almacena en una variable de caracteres. El proceso se repite para obtener los dígitos restantes del número, cada vez dividiendo el resultado anterior por 10 y almacenando el resto. Una vez que se han obtenido todos los dígitos, se invierte el orden de los caracteres para que la cadena represente correctamente el número en formato decimal.
+
+
+# 2.12 Instrucciones lógicas
+
+Las instrucciones lógicas son un tipo de instrucciones de programación que se utilizan para realizar operaciones lógicas en los datos que se encuentran en la memoria del ordenador. Estas instrucciones se utilizan para tomar decisiones y controlar el flujo de un programa.
+
+_Entre las instrucciones lógicas más comunes se encuentran:_
+
+**AND:** esta instrucción realiza una operación lógica AND bit a bit entre dos valores. Si ambos valores son iguales a 1, el resultado es 1, de lo contrario, el resultado es 0.
+
+**OR:** esta instrucción realiza una operación lógica OR bit a bit entre dos valores. Si al menos uno de los valores es igual a 1, el resultado es 1, de lo contrario, el resultado es 0.
+
+**NOT:** esta instrucción realiza una operación lógica NOT bit a bit sobre un valor. Si el valor es igual a 0, el resultado es 1, de lo contrario, el resultado es 0.
+
+**XOR:** esta instrucción realiza una operación lógica XOR bit a bit entre dos valores. Si los valores son diferentes, el resultado es 1, de lo contrario, el resultado es 0.
+
+Estas instrucciones son fundamentales en la programación de sistemas y en la programación de microcontroladores, ya que permiten tomar decisiones y realizar operaciones lógicas sobre los datos que se manejan.
