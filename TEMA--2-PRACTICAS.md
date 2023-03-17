@@ -269,6 +269,9 @@ y por ultimo con la secuencia de comandos se imnprime el valor ya con el desplaz
 
  ![image](https://user-images.githubusercontent.com/111895528/222918921-8e133c4b-6f45-4ed5-82f8-86acd4894870.png)
 ## Resultados
+
+Este es conocido como shift right como se observo necesita 2 datos para funcionar el cual es el el valor que se desea desplazar y el valor que diga cuantos desplazamientos dará
+
 ![image](https://user-images.githubusercontent.com/111895528/222919008-376dd764-4411-4a26-9c10-ec60d18ffb7f.png)
 
 ## Análisis
