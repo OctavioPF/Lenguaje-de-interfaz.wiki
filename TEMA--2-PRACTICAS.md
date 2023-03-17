@@ -249,15 +249,24 @@ Instrucciones de Desplazamiento, Rotación y Adeudos. (s. f.). http://hernandez
 
 # PRACTICA 8
 ## Resumen
+En esta practica re realizo eñl desplazamiento a la derecha el cualñ sirvio para ver como es su funcionamiento de igual manera se nos enseño que podemos realizar el salto de linea y retorno con una secuencia de comandos 
 
 ## Objetivo
 Realizar un programa en ensamblador  que realice **Desplazamiento** a la derecha
 
 ## Introducción
-programa en lenguaje ensamblador que realiza un desplazamiento hacia la izquierda. Este programa utiliza la instruccion básica
+programa en lenguaje ensamblador que realiza un desplazamiento hacia la derecha . Este programa utiliza la instruccion básicas shr para realizar el desplazamiento pra que funcione se necesita de 2 datos los cuales son el nuemro y cuantos salto se rewaliozaran
 
 
 ## Metodología
+En la seccion de .data se uso 2 comandos los cuales sirven para mas adelante realizar el salto de linea automatico
+sequido de esto se realizo por guardar los 2 datos que  se necesitan para realiozar el desplazamiento los cuales son el 8 y el 1 
+
+El 8 es el numero al quye se le realizara el desplazamiento a la derecha y se guarda en "ebx"
+
+De igual manera el 1 es el numero que se usa con la etiqueta "shl" 
+y por ultimo con la secuencia de comandos se imnprime el valor ya con el desplazamiento, tam,bien se realiza la impresion del salto de linea y el retorno
+
  ![image](https://user-images.githubusercontent.com/111895528/222918921-8e133c4b-6f45-4ed5-82f8-86acd4894870.png)
 ## Resultados
 ![image](https://user-images.githubusercontent.com/111895528/222919008-376dd764-4411-4a26-9c10-ec60d18ffb7f.png)
