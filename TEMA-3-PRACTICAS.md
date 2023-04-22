@@ -1,67 +1,68 @@
 
 # PRACTICA IF
 ## Resumen
-Basándonos en el código ya echo el cual  imprime la cadena **"hola mundo"** , vamos a investigar cada parte de  este código para ver su funcionamiento y poder observar lo importante da cada palabra y el por que debe de estar presente 
+En la presente practica se mostrara el desarrollo de un código que realizara una comparación de un numero con otro y si la condición del if se cumple cambiara el valor de el numero
 ## Objetivo
- El objetivo principal de esta practica es el analizar cada parte del código de **hola mundo** para poder entender de mejor manera su funcionamiento de cada parte
+ El objetivo principal de esta practica es el analizar el comportamiento que usa el lenguaje ensamblador al momento de agregar código para realizar una condición if
 ## Introducción
-En esta practica se realizo un programa el cual imprime un mensaje *"hola mundo"**  en la consola utilizando el lenguaje ensamblador y de la misma manera conocer cada parte del código
+En esta practica se realizo un programa el cual su principal funcxion es el de comparar mediante un if y utilizando saltos condiucionales e incondicionales para respetar la estructura que se debe de seguir en ensamblador para evitar problemas
 ## Metodología
+![image](https://user-images.githubusercontent.com/111895528/233801599-f3ccbc45-b8e7-42cc-8071-234eec2fbe49.png)
+
+
 ### explicación de lo realizado 
-En la sección .data del programa, definí una cadena de caracteres llamada mensaje que contiene el mensaje "Hola mundo" seguido de un carácter que da salto de linea pero que esta en numero ASCII y el retorno de carro que también esta en ASCII que corresponden al **10 y 13**
 
-En la sección **.text** del programa, utilicé la etiqueta **_start** este indica el punto de entrada del programa también lo podemos tomar como que aquí comienzan las instrucciones Luego, utilicé instrucciones 
-que ayudaron primeramente a llamar la función **write** del sistema lo siguiente fue decirle al sistema que la salida iba a ser estándar, se debe de guardar la dirección del mensaje y después se debe de saber la longitud del mensaje  y se llama al sistema
+Al realizar el codigo el comando que se utilizo principalmente para su funcionamiento es CMP tambien lo que destaca es el uso de los saltos que ayudan a llevar el control de la condicion if que se esta manejando en el codigo
 
-   ` mov eax, 4 `    
-    
-   ` mov ebx, 1 `    
 
-`mov ecx, mensaje`
 
-   ` mov edx, 14 `       
-
-`int 0x80`
-  
-Finalmente, utilicé otras líneas para salir del programa exitosamente  el cual solo corresponde a 3 Líneas de código
-
-`mov eax, `
-
-`xor ebx, ebx`
-
-`int 0x80`
-
-cada una de esta líneas se trato de explicar con puros comentarios que ayuden entender cada parte del código
 ## Resultados
-este es el código realizado con todo sus comentarios que ayuden a su  mejor comprención
-
-
-![image](https://user-images.githubusercontent.com/111895528/221331179-77f722d3-5410-4654-a087-3b733a5e966b.png)
-``
+en este caso al ensamblarlo y ejecutarlko scomo resultado nos da 0 
+![image](https://user-images.githubusercontent.com/111895528/233801727-c1fa9fba-55c0-43c9-a04c-b60d36710d92.png)
 
 
 por otra parte tenemos que compilar y ejecutar el programa el cual se hace mediante la terminal de Linux
 
-![image](https://user-images.githubusercontent.com/111895528/221332015-3f09b932-2457-4001-b8ad-8d8ef42645e3.png)
-
+![image](https://user-images.githubusercontent.com/111895528/233143550-de1d3832-2413-4420-b91f-9079d0cb72a3.png)
 ## Análisis
-El resultado fue el esperado se comprendio  de manera mejor si nos enfocamos en que cada palabra que se escribe tiene un por que en el lenguaje ensamblador se logro completar el objetivo de la practica
+El resultado fue el esperado se comprendió  de manera mejor como es el funcionamiento de la condición if el cual se ayuda de los saltos condicionales e incondicionales
+
+
 
 ##Conclusiones
-En conclusion existe mucha informacion de este lenguaje y se debe de comprender la importancia de cada linea ya que esto puede causar errores si llegamos a utilizar otras palabras el cual se desconoce su objetivo en este lenguaje 
-## Referencias
-
-Vasquez, J. (2021, 13 diciembre). ¿Ensamblador?, ¿Lenguaje maquina?, Escribiendo un Hola mundo 🔥. Medium. https://jimmyvazz.medium.com/ensamblador-lenguaje-maquina-escribiendo-un-hola-mundo-beafd9848576
-
-Laureano, A. (2019, 30 enero). Tarea 1: Hola Mundo en Lenguaje Ensamblador. https://pythonambrocioisaias.blogspot.com/2019/01/emu8086-turbo-assambler-selecciona-la.html
+En conclusion existe mucha informacion de este lenguaje y se debe de comprender la importancia de cada linea que se presento y el comportamiento de los saltos para llevar un mejor control en este lenguaje 
 
 
+### Practica FOR
 
-### Practica for
 
+## Resumen
+En la presente practica se mostrara el desarrollo de un código que realizara un bFOR en el lenguaje ensamblador 
+## Objetivo
+ El objetivo principal de esta practica es el analizar el comportamiento que usa el lenguaje ensamblador al momento de agregar código para realizar un  FOR
+## Introducción
+En esta practica se realizo un programa el cual su principal funcxion es el FOR el cual consiste en la repeticion de una instruccion compuesta un numero de veces especificadas 
+
+## Metodología
 ![image](https://user-images.githubusercontent.com/111895528/233143910-d81cb349-b316-47ad-a31e-7b449828ed04.png)
 
 
-![image](https://user-images.githubusercontent.com/111895528/233143550-de1d3832-2413-4420-b91f-9079d0cb72a3.png)
+### explicación de lo realizado 
+se asigno el valor de 3 que es el valor de veces que se realizara lo que se realizara en erl for es la funcion add el cual suma  y en este cxaso se le esta diciendo que sumara eax los valores de ecx y procede a repetir esta accion mediante el loop for
+
+## Resultados
+en este caso al ensamblarlo y ejecutarlko scomo resultado nos da 3 
+![image](https://user-images.githubusercontent.com/111895528/233801727-c1fa9fba-55c0-43c9-a04c-b60d36710d92.png)
+
+
+
+## Análisis
+El resultado fue el esperado se comprendió  de manera mejor como es el funcionamiento del for el cual se ayuda de l comando loop for y de funciones comoi las que hemos visto anteriormente
+
+
+
+##Conclusiones
+
+
 
 
