@@ -17,13 +17,12 @@ Al realizar el codigo el comando que se utilizo principalmente para su funcionam
 
 
 ## Resultados
-en este caso al ensamblarlo y ejecutarlko scomo resultado nos da 0 
+en este caso al ensamblarlo y ejecutarlo scomo resultado nos da 0 
 ![image](https://user-images.githubusercontent.com/111895528/233801727-c1fa9fba-55c0-43c9-a04c-b60d36710d92.png)
 
 
-por otra parte tenemos que compilar y ejecutar el programa el cual se hace mediante la terminal de Linux
 
-![image](https://user-images.githubusercontent.com/111895528/233143550-de1d3832-2413-4420-b91f-9079d0cb72a3.png)
+
 ## Análisis
 El resultado fue el esperado se comprendió  de manera mejor como es el funcionamiento de la condición if el cual se ayuda de los saltos condicionales e incondicionales
 
@@ -52,8 +51,7 @@ se asigno el valor de 3 que es el valor de veces que se realizara lo que se real
 
 ## Resultados
 en este caso al ensamblarlo y ejecutarlko scomo resultado nos da 3 
-![image](https://user-images.githubusercontent.com/111895528/233801727-c1fa9fba-55c0-43c9-a04c-b60d36710d92.png)
-
+![image](https://user-images.githubusercontent.com/111895528/233143550-de1d3832-2413-4420-b91f-9079d0cb72a3.png)
 
 
 ## Análisis
