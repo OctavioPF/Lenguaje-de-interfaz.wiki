@@ -65,6 +65,9 @@ El resultado fue el esperado se comprendió  de manera mejor como es el funciona
 
 
 # PRACTICA PROCEDIMIENTO
+## METODOLOGIA
+
+![image](https://user-images.githubusercontent.com/111895528/234076386-aecb90cd-cedc-4e0c-9b90-d622143a7895.png)
 
 
 ![image](https://user-images.githubusercontent.com/111895528/234076197-30444676-9569-460a-add1-dbdcb79cabd8.png)
