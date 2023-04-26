@@ -71,3 +71,11 @@ El resultado fue el esperado se comprendió  de manera mejor como es el funciona
 
 
 ![image](https://user-images.githubusercontent.com/111895528/234076197-30444676-9569-460a-add1-dbdcb79cabd8.png)
+
+
+# Practica Macro
+
+![image](https://user-images.githubusercontent.com/111895528/234646909-089819d4-050f-4d87-8595-2833c764b805.png)
+
+
+![image](https://user-images.githubusercontent.com/111895528/234648212-346fb08a-f4be-4944-b918-e65407b031a0.png)
