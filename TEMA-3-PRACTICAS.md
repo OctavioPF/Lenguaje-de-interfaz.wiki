@@ -1,11 +1,11 @@
 
 # PRACTICA IF
 ## Resumen
-En la presente practica se mostrara el desarrollo de un código que realizara una comparación de un numero con otro y si la condición del if se cumple cambiara el valor de el numero
+En la presente practica se mostrara el desarrollo de un código que realizara una comparación de un numero con otro y si la condición del if se cumple cambiara el valor de el numero1
 ## Objetivo
  El objetivo principal de esta practica es el analizar el comportamiento que usa el lenguaje ensamblador al momento de agregar código para realizar una condición if
 ## Introducción
-En esta practica se realizo un programa el cual su principal funcxion es el de comparar mediante un if y utilizando saltos condiucionales e incondicionales para respetar la estructura que se debe de seguir en ensamblador para evitar problemas
+En esta practica se realizo un programa el cual su principal función es el de comparar mediante un if y utilizando saltos condicionales e incondicionales para respetar la estructura que se debe de seguir en ensamblador para evitar problemas en otras palabras permiten controlar el flujo de ejecución de un programa.
 ## Metodología
 ![image](https://user-images.githubusercontent.com/111895528/233801599-f3ccbc45-b8e7-42cc-8071-234eec2fbe49.png)
 
@@ -26,7 +26,7 @@ en este caso al ensamblarlo y ejecutarlo scomo resultado nos da 0
 ## Análisis
 El resultado fue el esperado se comprendió  de manera mejor como es el funcionamiento de la condición if el cual se ayuda de los saltos condicionales e incondicionales
 
-
+ El programa utiliza las instrucciones básicas de ensamblador como mov, cmp, jz, jnz e int 0x80
 
 ##Conclusiones
 En conclusion existe mucha informacion de este lenguaje y se debe de comprender la importancia de cada linea que se presento y el comportamiento de los saltos para llevar un mejor control en este lenguaje 
@@ -36,18 +36,18 @@ En conclusion existe mucha informacion de este lenguaje y se debe de comprender 
 
 
 ## Resumen
-En la presente practica se mostrara el desarrollo de un código que realizara un bFOR en el lenguaje ensamblador 
+En la presente practica se mostrara el desarrollo de un código que realizara un FOR en el lenguaje ensamblador para realizar operaciones aritméticas y mostrar el resultado en la consola
+
 ## Objetivo
  El objetivo principal de esta practica es el analizar el comportamiento que usa el lenguaje ensamblador al momento de agregar código para realizar un  FOR
 ## Introducción
-En esta practica se realizo un programa el cual su principal funcxion es el FOR el cual consiste en la repeticion de una instruccion compuesta un numero de veces especificadas 
-
+En esta practica se realizo un programa el cual su principal función es el FOR esto ayudara a conocer y poder aplicar las estructuras de control y son herramientas fundamentales en la programación que permiten controlar el flujo de ejecución de un programa
 ## Metodología
 ![image](https://user-images.githubusercontent.com/111895528/233143910-d81cb349-b316-47ad-a31e-7b449828ed04.png)
 
 
 ### explicación de lo realizado 
-se asigno el valor de 3 que es el valor de veces que se realizara lo que se realizara en erl for es la funcion add el cual suma  y en este cxaso se le esta diciendo que sumara eax los valores de ecx y procede a repetir esta accion mediante el loop for
+se asigno el valor de 3 que es el valor de veces que se realizara lo que se realizara en erl for es la función add el cual suma  y en este caso se le esta diciendo que sumara eax los valores de ecx y procede a repetir esta accion mediante el loop for
 
 ## Resultados
 en este caso al ensamblarlo y ejecutarlko scomo resultado nos da 3 
