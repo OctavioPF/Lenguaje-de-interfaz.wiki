@@ -334,3 +334,32 @@ significa que el resultado de la rotación tiene un número par de unos en su re
 ## Referencias
 
 
+# PRACTICA 11
+## Resumen
+En esta practica, se solicita al usuario que ingrese un número y el número ingresado se imprime en la pantalla. Para esto se utilizan las llamadas al sistema 4 y 3 que se utilizan para escribir en la pantalla y leer desde la entrada estándar, respectivamente.
+## Objetivo
+Realizar un programa en ensamblador  que capturar un número ingresado por el usuario y mostrarlo en pantalla con un mensaje antes y después del número.
+
+## Introducción
+Este programa utiliza una llamada al sistema para imprimir un mensaje a la consola y capturar el número ingresado por el usuario. Cuando se ejecute el programa, solicita al usuario  un número e imprime el número ingresado en la consola.
+
+
+## Metodología
+ 
+![image](https://github.com/OctavioPF/Lenguaje-de-interfaz/assets/111895528/da84c44b-92f2-45a0-8bb9-4dc658a03a30)
+![image](https://github.com/OctavioPF/Lenguaje-de-interfaz/assets/111895528/48e0d3fd-3f5a-4586-88ce-0eba8504ccb0)
+
+ Se deben definir tres cadenas  en la sección .data: Msg1, Msg2 y Msg3. Msg1 es una cadena que solicita al usuario que ingrese un número, Msg2 es una cadena que muestra el número ingresado y Msg3 es una cadena que agrega una línea en blanco después de que se muestra el número. 
+ En la sección .text se usa la llamada del sistemapara mostrar Msg1 en la pantalla, despues de esto se usa la llamada al sistema de lectura para capturar el número de dos dígitos ingresado por el usuario y lo almacena en una variable de número y se usa write para mostrar Msg2 en la pantalla seguido de un número y finaliza el sistema
+## Resultados
+
+## Análisis
+Como en la practica anterior de rotación as la izquierda se usan los mismos valores funciona igual que la rotación anterior sin embargo este lo realiza a la derecha esto hace que el resultado sea p investigando un poco mas se encontró que eso se debe a el **flag de pariedad** lo puede estar afectando 
+
+significa que el resultado de la rotación tiene un número par de unos en su representación binaria. Si el valor de PF está establecido en "I" (impar), significa que el resultado de la rotación tiene un número impar de unos en su representación binaria.
+
+## Conclusiones
+
+## Referencias
+![image](https://github.com/OctavioPF/Lenguaje-de-interfaz/assets/111895528/47566a43-2a85-45c1-990b-3d485acd1926)
+
