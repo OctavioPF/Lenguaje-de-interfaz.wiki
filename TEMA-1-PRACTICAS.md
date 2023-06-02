@@ -20,14 +20,6 @@ Luego,  en Visual Studio Code, se creo un archivo con la extensión ".asm" y se 
 ### explicación de lo realizado 
 
 ## Resultados
-este es el código realizado con todo sus comentarios que ayuden a su  mejor comprención
-
-
-![image](https://user-images.githubusercontent.com/111895528/221331179-77f722d3-5410-4654-a087-3b733a5e966b.png)
-``
-
-
-por otra parte tenemos que compilar y ejecutar el programa el cual se hace mediante la terminal de Linux
 
 ![image](https://user-images.githubusercontent.com/111895528/221332015-3f09b932-2457-4001-b8ad-8d8ef42645e3.png)
 
@@ -35,7 +27,7 @@ por otra parte tenemos que compilar y ejecutar el programa el cual se hace media
 El resultado fue el esperado se comprendio  de manera mejor si nos enfocamos en que cada palabra que se escribe tiene un por que en el lenguaje ensamblador se logro completar el objetivo de la practica
 
 ##Conclusiones
-En conclusion existe mucha informacion de este lenguaje y se debe de comprender la importancia de cada linea ya que esto puede causar errores si llegamos a utilizar otras palabras el cual se desconoce su objetivo en este lenguaje 
+En conclusion existe mucha informacion de este lenguaje y se debe de comprender la importancia de cada linea ya que esto puede causar errores si llegamos a utilizar otras palabras el cual se desconoce su objetivo en este lenguaje
 ## Referencias
 
 Vasquez, J. (2021, 13 diciembre). ¿Ensamblador?, ¿Lenguaje maquina?, Escribiendo un Hola mundo 🔥. Medium. https://jimmyvazz.medium.com/ensamblador-lenguaje-maquina-escribiendo-un-hola-mundo-beafd9848576
