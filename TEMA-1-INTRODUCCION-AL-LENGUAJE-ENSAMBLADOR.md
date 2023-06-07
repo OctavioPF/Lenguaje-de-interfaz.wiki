@@ -146,7 +146,7 @@ El ensamblado se lleva a cabo invocando al MASM. Este puede ser invocado, usando
 
 Objeto. - Es el nombre para el archivo .OBJ Ejecutable. - Nombre del archivo .EXE Mapa. - Nombre del archivo mapa Librería. - Nombre del archivo biblioteca de rutinas
 
-** _Ejecución_**
+**_Ejecución_**
 
 Para la ejecución del programa simplemente basta teclear su nombre en el prompt de MS-DOS y teclear ENTER. Con esto el programa será cargado en memoria y el sistema procederá a ejecutarlo. 
 
