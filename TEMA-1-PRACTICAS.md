@@ -26,7 +26,8 @@ Luego,  en Visual Studio Code, se creo un archivo con la extensión ".asm" y se 
 ## Análisis
 El resultado fue el esperado se comprendio  de manera mejor si nos enfocamos en que cada palabra que se escribe tiene un por que en el lenguaje ensamblador se logro completar el objetivo de la practica
 
-##Conclusiones
+## Conclusiones
+
 En conclusion existe mucha informacion de este lenguaje y se debe de comprender la importancia de cada linea ya que esto puede causar errores si llegamos a utilizar otras palabras el cual se desconoce su objetivo en este lenguaje
 ## Referencias
 
