@@ -10,43 +10,50 @@ En esta practica se realizo un programa el cual imprime un mensaje *"hola mundo"
 
 ![image](https://user-images.githubusercontent.com/111895528/221331179-77f722d3-5410-4654-a087-3b733a5e966b.png)
 
-En la sección .data del programa, definí una cadena de caracteres llamada mensaje que contiene el mensaje "Hola mundo" seguido de un carácter que da salto de linea pero que esta en numero ASCII y el retorno de carro que también esta en ASCII que corresponden al **10 y 13**
+La sección .data es el área de la memoria donde se pueden almacenar datos y variables. Al incluir la línea "section.data" en el código, indica que a partir de este momento declarará y almacenará los datos. En el código que se muestra, se declara una cadena denominada "mensaje", que se utilizará más adelante en el programa.
 
-En la sección **.text** del programa, utilicé la etiqueta **_start** este indica el punto de entrada del programa también lo podemos tomar como que aquí comienzan las instrucciones Luego, utilicé instrucciones 
-que ayudaron primeramente a llamar la función **write** del sistema lo siguiente fue decirle al sistema que la salida iba a ser estándar, se debe de guardar la dirección del mensaje y después se debe de saber la longitud del mensaje  y se llama al sistema
+Para indicar que se trata de una cadena, se utiliza la directiva "db", que significa "determinar bytes". Además, se incluyen dos números en la secuencia:
+10 y 0. El primero indica una nueva línea y el segundo indica el final de la cadena.
 
-   ` mov eax, 4 `    
-    
-   ` mov ebx, 1 `    
+La parte .text es el área de memoria que almacenará las instrucciones del programa. Allí se encuentra el código que será ejecutado por el procesador. En el código presentado, se incluye la línea "section.text" para indicar que el código del programa se escribirá a partir de este punto.
 
-`mov ecx, mensaje`
+La línea "global _start" es una declaración que se usa para indicar que la etiqueta "_start" es global y, por lo tanto, accesible desde cualquier parte de su código. Esta  sirve como punto de entrada al programa.
 
-   ` mov edx, 14 `       
+En la línea "mov eax, 4", el número 4 se mueve al registro EAX. Este registro se utiliza como acumulador para operaciones aritméticas y lógicas. En este caso, el número 4 indica que se realizará una llamada al sistema para utilizar la función "write".
 
-`int 0x80`
-  
-Finalmente, utilicé otras líneas para salir del programa exitosamente  el cual solo corresponde a 3 Líneas de código
+En la línea "mov ebx, 1", el número 1 se mueve al registro EBX. Este registro se utiliza para almacenar datos que serán utilizados por las funciones del sistema. En este caso, el número 1 indica que se utilizará la salida estándar para imprimir el contenido.
 
-`mov eax, `
+En la línea "mov ecx, mensaje", la dirección de memoria de la cadena "mensaje" se mueve al registro ECX. Esto permite que la función "write" sepa en qué parte de la memoria se imprime la cadena.
 
-`xor ebx, ebx`
+La línea "mov edx, 13" se refiere a la longitud de la cadena que se imprimirá. En este caso, el valor es 13, que es el número de caracteres en la cadena "¡Hola mundo!" más saltos de línea.
 
-`int 0x80`
+La línea "int 0x80" es una interrupción de software que llama a una función del sistema para imprimir el mensaje. La función "escribir" toma los valores que se encuentran en los registros EBX, ECX y EDX para determinar la salida estándar, la cadena a imprimir y la cantidad de caracteres a imprimir.
 
-cada una de esta líneas se trato de explicar con puros comentarios que ayuden entender cada parte del código
-## Resultados
+En la línea "mov eax, 1", el número 1 se mueve al registro EAX. Este registro se utiliza como acumulador para operaciones aritméticas y lógicas. En este caso, el número 1 indica que se realizará una llamada al sistema para utilizar la función "salir".
+
+La línea "xor ebx, ebx" establece efectivamente el valor del registro EBX en cero. Esto se utiliza para indicar que el programa se ha ejecutado correctamente y no se han producido errores.
+
+La línea "int 0x80" es otra interrupción de software que llama a una función del sistema para salir del programa. La función "exit" detiene la ejecución del programa y devuelve el control al sistema operativo. Resultado
+Y así es como obtuvimos la impresión del tablero del mensaje que definimos, "Hola mundo".
+
+********
+
+
+###  Resultados
 
 por otra parte tenemos que compilar y ejecutar el programa el cual se hace mediante la terminal de Linux
 Y es así como obtenemos una impresión en consola del mensaje que hemos definido, "Hola Mundo".
 
 ![image](https://user-images.githubusercontent.com/111895528/221332015-3f09b932-2457-4001-b8ad-8d8ef42645e3.png)
 
-## Análisis
-El resultado fue el esperado se comprendió  de manera mejor si nos enfocamos en que cada palabra que se escribe tiene un por que en el lenguaje ensamblador se logro completar el objetivo de la practica
+### Análisis
+Al escribir el famoso programa "Hello World" en lenguaje ensamblador, aprende los conceptos básicos de la gestión de registros, la estructura básica del programa, la interacción con el sistema operativo y cómo imprimir texto en la versión de consola.
 
-##Conclusiones
-Existe mucha información de este lenguaje y se debe de comprender la importancia de cada línea ya que esto puede causar errores si llegamos a utilizar otras palabras el cual se desconoce su objetivo en este lenguaje 
-## Referencias
+Es importante entender que el lenguaje ensamblador es un lenguaje de bajo nivel, lo que significa que es muy cercano al lenguaje de máquina que usan las computadoras, por lo que se requiere un conocimiento y comprensión más profundos de los registros y cómo se procesan. También aprenderá la importancia de las partes del programa, como la sección .data para almacenar datos y la sección .text para el código principal.
+
+### Conclusión
+En pocas palabras, la implementación del programa “Hello World” nos permite entender de manera sencilla cómo se puede imprimir un mensaje en pantalla en un lenguaje de bajo nivel como NASM, utilizando el sistema de registros y llamadas. Además, aprendimos la estructura básica de un programa NASM, la importancia de las secciones .data y .text, cómo usar comandos para establecer variables y datos, y cómo implementar interrupciones para llamar funciones desde el sistema operativo. Este conocimiento nos será útil en el futuro para desarrollar aún más nuestras habilidades de programación de bajo nivel y comprender cómo funcionan los programas en niveles más profundos. 
+### Referencias
 
 Vasquez, J. (2021, 13 diciembre). ¿Ensamblador?, ¿Lenguaje maquina?, Escribiendo un Hola mundo 🔥. Medium. https://jimmyvazz.medium.com/ensamblador-lenguaje-maquina-escribiendo-un-hola-mundo-beafd9848576
 
