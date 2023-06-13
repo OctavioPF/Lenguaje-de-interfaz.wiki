@@ -1,3 +1,5 @@
+
+***
 # PRACTICA 1
 ## Practica 1 Medio sumador en Minecraft
 ### Resumen
@@ -634,3 +636,32 @@ Practicar saltos en lenguaje ensamblador es una herramienta muy útil para poder
 
 ### Referencias
 No han sido usados. 
+# Practica 13 
+## Practica 13 saltos condicionales
+### resumen
+Este código es un programa que realiza la división entre dos números ya escritos del código. Si el divisor es cero, se muestra un mensaje de error en la salida estándar.
+
+### Objetivo
+Aprender a realizar operaciones aritméticas básicas en lenguaje ensamblador, especialmente la división, y manejar excepciones mediante saltos como la división por cero.
+
+### Introducción
+En esta practica aprenderemos a manejar excepciones en el ensamblador x86. En particular, se discutirá la excepción de "dividir por cero", donde se mostrará un mensaje de error al usuario cuando intente dividir un número por cero. Además, también incluirá una función que verifica si un número es cero y muestra el resultado de la división si es posible. 
+
+### Metodología
+Este código realiza una operación de división con un valor fijo de 2 y muestra el resultado por pantalla. Comienza definiendo la sección de datos, donde se almacenan los mensajes que se van a mostrar en pantalla. En la sección de bss se define una variable llamada "resultado" de un byte de tamaño, que será utilizada para almacenar el resultado de la división.
+
+En la sección de texto, comienza la ejecución del programa en la etiqueta "_start". La primera instrucción "mov eax, 4" se encarga de cargar el número de sistema que indica que se va a mostrar un mensaje en pantalla. Luego se limpia el registro edx con la instrucción "mov edx, 0", ya que no se necesita contar la cantidad de caracteres a mostrar. Se carga el número 2 en el registro ebx con la instrucción "mov ebx, 2", que será el valor utilizado para la operación de división.
+
+A continuación, se realiza la división de 2 entre 2, que siempre será 1. Antes de la división se compara si el valor de ebx es igual a 0, en caso afirmativo se salta a la etiqueta "escero". Si el valor es distinto de 0, se realiza la división con la instrucción "div ebx". Luego se agrega el valor de 48 a ebx para convertir el resultado a su valor ASCII, ya que el valor almacenado en ebx es un valor numérico en su representación interna. El valor ASCII de "0" es 48, por lo que se agrega ese valor para convertir el resultado a un carácter imprimible.
+
+A continuación, se muestra el resultado por pantalla utilizando la interrupción de sistema "int 0x80", que se encarga de mostrar el mensaje en pantalla. Finalmente, se salta a la etiqueta "salir" y se termina la ejecución del programa con las instrucciones "mov eax, 1", "mov ebx, 0" e "int 0x80".
+
+### Resultado
+
+### Análisis
+El código que se muestra es un programa escrito en lenguaje ensamblador que lee alguna palabra clave y la divide por un número proporcionado por el usuario. Si el usuario proporciona 0 como divisor, el programa muestra un mensaje de error.
+
+### Conclusión
+Este ejercicio nos permitió comprender cómo podemos realizar operaciones matemáticas simples en el ensamblador, en este caso, la división. Además, hemos aprendido a manejar las excepciones en ensamblador, especialmente en el caso de la división por 0. Es importante notar que aunque el código es corto, hace uso de muchas de las funciones y características del compilador ensamblador ensamblador , esto nos ayuda a comprender mejor el lenguaje y su funcionamiento. Referencias
+No han sido usados. 
+
