@@ -50,8 +50,8 @@ La práctica se ha realizado con éxito y se ha comprobado que medio sumador fun
 Al implementar el medio sumador en Minecraft, es posible comprender de una manera más realista e interesante cómo funcionan las puertas lógicas básicas como AND, NOT y OR. Esto nos permite reafirmar conocimientos previos y comprender mejor cómo funcionan estas herramientas en la lógica de los circuitos electrónicos. Además, utilizar los videojuegos como herramienta didáctica permite una mayor interacción y motivación de los alumnos, o al menos en mi caso, hace que el proceso de aprendizaje sea más ameno y útil. Con todo, esta experiencia es una forma divertida y efectiva de aprender sobre puertas lógicas y su aplicación en la construcción de circuitos electrónicos.
 
 ### Referencias 
-A. (2022a, diciembre 12). ▷▷▷ ¿Qué es un medio sumador? (Actualizado 2023). Krypton Solid. https://kryptonsolid.com/que-es-un-medio-sumador/
-A. (2023). ¿Qué es un medio sumador? - definición de techopedia. Icy Science. https://es.theastrologypage.com/half-adder
+ * (2022a, diciembre 12). ▷▷▷ ¿Qué es un medio sumador? (Actualizado 2023). Krypton Solid. https://kryptonsolid.com/que-es-un-medio-sumador/
+*  (2023). ¿Qué es un medio sumador? - definición de techopedia. Icy Science. https://es.theastrologypage.com/half-adder
 # PRACTICA 2
 ## Resumen
 Basándonos en el código ya echo el cual  imprime la cadena **"hola mundo"** , vamos a investigar cada parte de  este código para ver su funcionamiento y poder observar lo importante da cada palabra y el por que debe de estar presente 
