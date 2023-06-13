@@ -17,27 +17,28 @@ A continuación, colocaremos las dos palancas en dos bloques y crearemos un pequ
 
 
 Ahora colocaremos dos bloques frente al final del camino de redstone que llevamos, sobre estos bloques colocaremos antorchas, y justo encima de las antorchas colocaremos dos bloques y un bloque de redstone. en la parte superior está a la altura de las antorchas y justo entre ellas Como se muestra en la imagen:
-![image](https://github.com/OctavioPF/Lenguaje-de-interfaz/assets/111895528/00c23e44-1688-4a98-8994-b6f6fada7ecf)
 
+![image](https://github.com/OctavioPF/Lenguaje-de-interfaz/assets/111895528/4a04a342-8b35-47e9-bca9-5e18ad079251)
 
 
 En la parte trasera de los bloques que hemos colocado pondremos una antorcha encima del bloque con redstone, también pondremos redstone detrás de las antorchas y algunas antorchas debajo. Como se muestra en la siguiente imagen:
 
-![image](https://github.com/OctavioPF/Lenguaje-de-interfaz/assets/111895528/a9640040-87de-4671-81f1-18280a72363a)
-
+![image](https://github.com/OctavioPF/Lenguaje-de-interfaz/assets/111895528/d309c35e-acf3-479d-9b7b-af693fa374fa)
 
 Ahora para el portal haremos un pequeño camino de bloques comenzando con un bloque entre las dos antorchas que colocamos anteriormente, y allí haremos las escaleras, pondremos el camino de redstone y lo llevamos a un lado, y finalmente poner el pistón.
 
-![image](https://github.com/OctavioPF/Lenguaje-de-interfaz/assets/111895528/5e1d73b1-760e-4da2-a311-89358f891ea9)
-
+![image](https://github.com/OctavioPF/Lenguaje-de-interfaz/assets/111895528/d9266bba-dd2e-44af-bc1f-fb6307081be3)
 
 Finalmente, con las dos antorchas detrás de los bloques, crearemos un camino que conduce al lado opuesto y quizás coloquemos un pistón que será el pistón que representará la suma. Y es así como tenemos un medio sumador funcionando de la siguiente manera, toma dos bits de entrada representados por las palancas y dependiendo de como se activen da resultados   
-![image](https://github.com/OctavioPF/Lenguaje-de-interfaz/assets/111895528/52633f73-9eab-45ff-8e42-f1fdd80f3ac3)
+
+![image](https://github.com/OctavioPF/Lenguaje-de-interfaz/assets/111895528/5f057262-dac3-4068-92bd-fe2b7164cca6)
+
 
 ### Resultados
 Aquí se muestra el circuito ya completo 
 
-![image](https://github.com/OctavioPF/Lenguaje-de-interfaz/assets/111895528/84693145-1cec-48b5-8d0a-696b04599d68)
+
+![image](https://github.com/OctavioPF/Lenguaje-de-interfaz/assets/111895528/006f49f7-93de-40ab-8849-48b36df7a6cb)
 
  usamos puertas lógicas AND, OR y NOT, que permiten nosotros para intercambiar valores de antorchas de redstone y dependiendo de la condición (valor de entrada) las variables de salida mostrarán el resultado. En cualquier caso, una comprensión más clara está en el video sobre las referencias de este método.
 
