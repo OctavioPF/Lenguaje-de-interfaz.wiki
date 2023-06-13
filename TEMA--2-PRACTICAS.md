@@ -1,5 +1,57 @@
+# PRACTICA 1
+## Practica 1 Medio sumador en Minecraft
+### Resumen
+se usó Minecraft para crear un circuito lógico llamado medio sumador que usa operaciones AND, NOT y OR. El objetivo es comprender cómo funcionan estas funciones y cómo se pueden usar para construir puertas lógicas. Para asegurarse de que la puerta funciona correctamente, sus resultados se compararon con una tabla de verdad que mostraba los resultados esperados de cada combinación. 
+
+### Objetivo
+Aprender cómo funcionan las compuertas lógicas básicas mediante la creación de un circuito de medio sumador en el videojuego Minecraft.
+
+### Introducción
+En este ejemplo, mostraremos cómo funciona el Medio sumador usando el videojuego Minecraft para aplicar los conceptos básicos de las puertas lógicas, que son herramientas de procesamiento de información. En este caso, se utilizarán las puertas AND, NOT y OR, al igual que los interruptores que permiten o no el flujo de corriente. Para comprobar que el Medio Sumador funciona correctamente, los resultados obtenidos se comparan con una tabla de verdad correcta.  
+### Metodología
+
+Primero, crearemos un circuito utilizando polvo de redstone, bloques de cualquier tipo, palancas, antorchas de piedra roja y dos pistones para simular el resultado.
+A continuación, colocaremos las dos palancas en dos bloques y crearemos un pequeño camino de redstone que salga de cada uno, como se muestra en la siguiente imagen:
+
+![image](https://github.com/OctavioPF/Lenguaje-de-interfaz/assets/111895528/025a0d8d-ff75-4881-bb45-f488fb5dc355)
 
 
+
+Ahora colocaremos dos bloques frente al final del camino de redstone que llevamos, sobre estos bloques colocaremos antorchas, y justo encima de las antorchas colocaremos dos bloques y un bloque de redstone. en la parte superior está a la altura de las antorchas y justo entre ellas Como se muestra en la imagen:
+![image](https://github.com/OctavioPF/Lenguaje-de-interfaz/assets/111895528/00c23e44-1688-4a98-8994-b6f6fada7ecf)
+
+
+
+En la parte trasera de los bloques que hemos colocado pondremos una antorcha encima del bloque con redstone, también pondremos redstone detrás de las antorchas y algunas antorchas debajo. Como se muestra en la siguiente imagen:
+
+![image](https://github.com/OctavioPF/Lenguaje-de-interfaz/assets/111895528/a9640040-87de-4671-81f1-18280a72363a)
+
+
+Ahora para el portal haremos un pequeño camino de bloques comenzando con un bloque entre las dos antorchas que colocamos anteriormente, y allí haremos las escaleras, pondremos el camino de redstone y lo llevamos a un lado, y finalmente poner el pistón.
+
+![image](https://github.com/OctavioPF/Lenguaje-de-interfaz/assets/111895528/5e1d73b1-760e-4da2-a311-89358f891ea9)
+
+
+Finalmente, con las dos antorchas detrás de los bloques, crearemos un camino que conduce al lado opuesto y quizás coloquemos un pistón que será el pistón que representará la suma. Y es así como tenemos un medio sumador funcionando de la siguiente manera, toma dos bits de entrada representados por las palancas y dependiendo de como se activen da resultados   
+![image](https://github.com/OctavioPF/Lenguaje-de-interfaz/assets/111895528/52633f73-9eab-45ff-8e42-f1fdd80f3ac3)
+
+### Resultados
+Aquí se muestra el circuito ya completo 
+
+![image](https://github.com/OctavioPF/Lenguaje-de-interfaz/assets/111895528/84693145-1cec-48b5-8d0a-696b04599d68)
+
+ usamos puertas lógicas AND, OR y NOT, que permiten nosotros para intercambiar valores de antorchas de redstone y dependiendo de la condición (valor de entrada) las variables de salida mostrarán el resultado. En cualquier caso, una comprensión más clara está en el video sobre las referencias de este método.
+
+
+### Análisis
+La práctica se ha realizado con éxito y se ha comprobado que medio sumador funciona correctamente tanto en la tabla de verdad como en el videojuego Minecraft. Esto muestra que el uso de la puerta lógica es correcto.
+
+### Conclusión
+Al implementar el medio sumador en Minecraft, es posible comprender de una manera más realista e interesante cómo funcionan las puertas lógicas básicas como AND, NOT y OR. Esto nos permite reafirmar conocimientos previos y comprender mejor cómo funcionan estas herramientas en la lógica de los circuitos electrónicos. Además, utilizar los videojuegos como herramienta didáctica permite una mayor interacción y motivación de los alumnos, o al menos en mi caso, hace que el proceso de aprendizaje sea más ameno y útil. Con todo, esta experiencia es una forma divertida y efectiva de aprender sobre puertas lógicas y su aplicación en la construcción de circuitos electrónicos.
+
+### Referencias 
+A. (2022a, diciembre 12). ▷▷▷ ¿Qué es un medio sumador? (Actualizado 2023). Krypton Solid. https://kryptonsolid.com/que-es-un-medio-sumador/
+A. (2023). ¿Qué es un medio sumador? - definición de techopedia. Icy Science. https://es.theastrologypage.com/half-adder
 # PRACTICA 2
 ## Resumen
 Basándonos en el código ya echo el cual  imprime la cadena **"hola mundo"** , vamos a investigar cada parte de  este código para ver su funcionamiento y poder observar lo importante da cada palabra y el por que debe de estar presente 
