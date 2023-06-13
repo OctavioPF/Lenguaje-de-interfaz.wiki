@@ -13,8 +13,7 @@ En este ejemplo, mostraremos cómo funciona el Medio sumador usando el videojueg
 Primero, crearemos un circuito utilizando polvo de redstone, bloques de cualquier tipo, palancas, antorchas de piedra roja y dos pistones para simular el resultado.
 A continuación, colocaremos las dos palancas en dos bloques y crearemos un pequeño camino de redstone que salga de cada uno, como se muestra en la siguiente imagen:
 
-![image](https://github.com/OctavioPF/Lenguaje-de-interfaz/assets/111895528/025a0d8d-ff75-4881-bb45-f488fb5dc355)
-
+![image](https://github.com/OctavioPF/Lenguaje-de-interfaz/assets/111895528/bf0d72dd-7946-417a-b742-8feb8bb8473f)
 
 
 Ahora colocaremos dos bloques frente al final del camino de redstone que llevamos, sobre estos bloques colocaremos antorchas, y justo encima de las antorchas colocaremos dos bloques y un bloque de redstone. en la parte superior está a la altura de las antorchas y justo entre ellas Como se muestra en la imagen:
