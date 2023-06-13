@@ -52,15 +52,16 @@ Al implementar el medio sumador en Minecraft, es posible comprender de una maner
 ### Referencias 
  * (2022a, diciembre 12). ▷▷▷ ¿Qué es un medio sumador? (Actualizado 2023). Krypton Solid. https://kryptonsolid.com/que-es-un-medio-sumador/
 *  (2023). ¿Qué es un medio sumador? - definición de techopedia. Icy Science. https://es.theastrologypage.com/half-adder
+
 # PRACTICA 2
-## Resumen
+## Practica 2 Hola Mundo
+### Resumen
 Basándonos en el código ya echo el cual  imprime la cadena **"hola mundo"** , vamos a investigar cada parte de  este código para ver su funcionamiento y poder observar lo importante da cada palabra y el por que debe de estar presente 
-## Objetivo
+### Objetivo
  El objetivo principal de esta practica es el analizar cada parte del código de **hola mundo** para poder entender de mejor manera su funcionamiento de cada parte
-## Introducción
+### Introducción
 En esta practica se realizo un programa el cual imprime un mensaje *"hola mundo"**  en la consola utilizando el lenguaje ensamblador y de la misma manera conocer cada parte del código
-## Metodología
-### explicación de lo realizado 
+### Metodología
 En la sección .data del programa, definí una cadena de caracteres llamada mensaje que contiene el mensaje "Hola mundo" seguido de un carácter que da salto de linea pero que esta en numero ASCII y el retorno de carro que también esta en ASCII que corresponden al **10 y 13**
 
 En la sección **.text** del programa, utilicé la etiqueta **_start** este indica el punto de entrada del programa también lo podemos tomar como que aquí comienzan las instrucciones Luego, utilicé instrucciones 
