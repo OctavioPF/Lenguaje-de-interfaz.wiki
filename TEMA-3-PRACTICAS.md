@@ -1,4 +1,6 @@
 
+***
+
 # PRACTICA 1
 ## Practica 1 IF
 ### Resumen
@@ -92,24 +94,74 @@ Los procedimientos son bloques de código que realizan una tarea específica y s
 
 ![image](https://user-images.githubusercontent.com/111895528/234076386-aecb90cd-cedc-4e0c-9b90-d622143a7895.png)
 
+En la sección .data, se definen dos mensajes msg1 y msg2.
+
+Cada mensaje está seguido por los caracteres 0xA y 0xD, que representan los caracteres de nueva línea y de retorno de carro respectivamente.
+
+El byte final de cada mensaje se establece en cero (0) para indicar el final del mensaje.
+
+La longitud de cada mensaje se calcula utilizando la directiva equ y la etiqueta $, que representa la dirección actual en la que se encuentra el ensamblador.
+
+En la sección .text, se define la etiqueta "imprime" que contiene la llamada al sistema write para imprimir en la consola. La llamada al sistema write se realiza mediante la interrupción 0x80 del kernel de Linux.
+
+La instrucción "ret" devuelve el control al llamador, es decir, cuando es llamado se ejecuta el bloque de código y regresa justo a donde fue llamado.
+En la etiqueta _start, se carga la dirección de msg1 en el registro ecx y la longitud de msg1 en edx.
+
+Luego se llama a la etiqueta imprime para imprimir el mensaje msg1.
+
+Después, se carga el valor 1 en el registro eax, que indica la llamada al sistema exit. Se carga el valor 0 en el registro ebx y se realiza una interrupción 0x80 para salir del programa.
+
+### Resultados
+Se logró imprimir un mensaje para demostrar el funcionamiento de los procedimientos en NASM. El resultado final fue el esperado.
 
 ![image](https://user-images.githubusercontent.com/111895528/234076197-30444676-9569-460a-add1-dbdcb79cabd8.png)
 
-En la sección .data, se definen dos mensajes msg1 y msg2.
-Cada mensaje está seguido por los caracteres 0xA y 0xD, que representan los caracteres de nueva línea y de retorno de carro respectivamente.
-El byte final de cada mensaje se establece en cero (0) para indicar el final del mensaje.
-La longitud de cada mensaje se calcula utilizando la directiva equ y la etiqueta $, que representa la dirección actual en la que se encuentra el ensamblador.
-En la sección .text, se define la etiqueta "imprime" que contiene la llamada al sistema write para imprimir en la consola. La llamada al sistema write se realiza mediante la interrupción 0x80 del kernel de Linux.
-La instrucción "ret" devuelve el control al llamador, es decir, cuando es llamado se ejecuta el bloque de código y regresa justo a donde fue llamado.
-En la etiqueta _start, se carga la dirección de msg1 en el registro ecx y la longitud de msg1 en edx.
-Luego se llama a la etiqueta imprime para imprimir el mensaje msg1.
-Después, se carga el valor 1 en el registro eax, que indica la llamada al sistema exit. Se carga el valor 0 en el registro ebx y se realiza una interrupción 0x80 para salir del programa.
+### Análisis
+El uso de procedimientos ofrece muchas ventajas en términos de modularidad, legibilidad y reutilización de código. Los procedimientos le permiten empaquetar bloques de código repetitivos en una sola función con nombres descriptivos, lo que hace que su código sea más fácil de leer y mantener. Además, los procedimientos se pueden definir una vez y reutilizar en diferentes partes del programa, ahorrando tiempo y esfuerzo a la hora de programar.
 
+### Conclusión
+Es posible apreciar el uso de procedimientos en lenguaje ensamblador y cómo estos pueden facilitar la escritura de programas más grandes y complejos. Los procedimientos le permiten reutilizar el código, lo que ahorra tiempo y esfuerzo, y hace que su código sea más fácil de leer y comprensible. ### ### ### Referencias
+No han sido usados. 
+# PRACTICA 4
+## Practica 4 MACRO
+### Resumen
+Este código demuestra cómo imprimir mensajes en la consola mediante llamadas al sistema proporcionadas por el sistema operativo. Las macros definidas por el usuario también se utilizan para simplificar la impresión de mensajes en la consola.
 
+### Objetivo
+Conocer y aplicar macros en NASM para facilitar la impresión de mensajes.
 
-# Practica Macro
+### Introducción
+Las macros son una característica importante del lenguaje ensamblador que permite definiciones de código reutilizables. Una macro es un conjunto de declaraciones que se pueden definir en una sola línea y se pueden llamar varias veces en diferentes partes del programa. Se pueden usar para encapsular código repetitivo o para definir instrucciones personalizadas que no están incluidas en la lista de instrucciones original.
+
+### Metodología  
 
 ![image](https://user-images.githubusercontent.com/111895528/234646909-089819d4-050f-4d87-8595-2833c764b805.png)
 
 
+La macro toma dos argumentos: el primer argumento es el mensaje que se desea imprimir, y el segundo argumento es la longitud del mensaje.
+
+La macro "imprime" utiliza la misma llamada al sistema "write" que hemos estado usando, pero se han simplificado las instrucciones.
+
+En lugar de tener que escribir las cuatro instrucciones de la llamada al sistema "write" cada vez que se quiere imprimir un mensaje, ahora se puede llamar a la macro "imprime" y pasar los argumentos necesarios.
+
+La sección ".data" define dos mensajes ("msg1" y "msg2") y sus longitudes ("len1" y "len2").
+
+El salto de línea y retorno de carro se indican con los caracteres ASCII 10 y 13 respectivamente, que son códigos para estos caracteres en la tabla ASCII.
+
+En la sección ".text", se utiliza la macro "imprime" dos veces para imprimir los mensajes definidos en la sección ".data". Para ello, se pasan ambos argumentos que son requeridos para que el macro pueda ejecutarse.
+
+Después de imprimir los mensajes, el programa finaliza su ejecución utilizando la llamada al sistema "exit".
+### Resultado
+Los resultados fueron positivos y se logró el objetivo de la práctica.
 ![image](https://user-images.githubusercontent.com/111895528/234648212-346fb08a-f4be-4944-b918-e65407b031a0.png)
+
+### Análisis
+El uso de la macro "imprimir" simplifica la impresión de mensajes en la consola y hace que su código sea más fácil de leer y mantener.
+
+### Conclusión
+Las macros son una herramienta muy útil que le permite simplificar la escritura de su código y aumentar la legibilidad y la capacidad de mantenimiento de su código. Al definir una serie de declaraciones que se pueden llamar varias veces, las macros eliminan la necesidad de escribir código repetitivo y reducen la cantidad de líneas de código que se deben escribir manualmente.
+
+### Referencias
+No han sido usados. 
+
+
