@@ -1,4 +1,4 @@
-# 4.1 El buffer de video en modo texto
+## 4.1 El buffer de video en modo texto
 ![image](https://github.com/OctavioPF/Lenguaje-de-interfaz/assets/111895528/f370371a-34a4-4f62-aade-c81542be2beb)
 
 Un buffer es un área de memoria para almacenamiento temporal de información, donde se almacenan datos a la espera de ser procesados. Un ejemplo común es la transmisión en búfer, que permite reproducir audio o video sin descargarlos primero al dispositivo. El uso de un búfer de video es muy importante en estas situaciones, ya que ayuda a evitar interrupciones en la reproducción debido a problemas de ancho de banda.
