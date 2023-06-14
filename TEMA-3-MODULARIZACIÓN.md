@@ -32,7 +32,7 @@ le permite abrir procedimientos desde otro programa, incluso si no están direct
 INCLUDE:
 vincula el programa que llama al procedimiento con su programa contenedor, lo que permite usarlo como si fuera su propio procedimiento. 
 
-### 3.2 Macros
+## 3.2 Macros
 
 En el lenguaje de programación ensamblador, una macro es un conjunto de instrucciones que se pueden invocar con un solo nombre y se ejecutan como una sola instrucción. Una macro se define mediante un identificador o nombre de macro y puede incluir parámetros formales que permiten su reutilización en diferentes partes del programa.
 
