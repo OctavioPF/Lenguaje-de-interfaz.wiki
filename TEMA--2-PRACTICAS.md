@@ -1,5 +1,7 @@
 
 ***
+
+***
 # PRACTICA 1
 ## Practica 1 Medio sumador en Minecraft
 ### Resumen
@@ -610,6 +612,7 @@ Aprenda a controlar el flujo de ejecución del programa con saltos condicionales
 En esta práctica exploraremos el uso de saltos en ensamblador. Los saltos son declaraciones que le permiten mover el flujo de ejecución del programa a otra parte de su código dependiendo de una condición o incondicionalmente. A través de esta práctica aprenderemos a utilizar diferentes saltos en general.
 
 ### Metodología 
+![image](https://github.com/OctavioPF/Lenguaje-de-interfaz/assets/111895528/9bf7d33e-2a06-412c-be7d-7f5e844051a1)
 
 
 Primero se define la sección .data, donde se almacenan las variables y cadenas que se utilizarán en el programa. En este caso, se definen dos mensajes, msg1 y msg2, con sus longitudes correspondientes (lonmsg1 y lonmsg2).
@@ -628,6 +631,8 @@ En resumen, el programa salta a la etiqueta 2 al principio, imprime "Etiqueta 2"
 
 En este caso, necesitamos cambiar a la declaración "Etiqueta 2":
 
+![image](https://github.com/OctavioPF/Lenguaje-de-interfaz/assets/111895528/917edb3b-70c6-41e1-abb2-05621ffddd0b)
+
 ### Análisis
 Este código muestra cómo se pueden usar los saltos para cambiar el flujo de ejecución de un programa y saltar a diferentes partes del código en función de una determinada condición. Los saltos son una poderosa herramienta que permite a los programadores controlar el flujo de ejecución de un programa y hacer que su código sea más eficiente y mantenible.
 
@@ -636,6 +641,7 @@ Practicar saltos en lenguaje ensamblador es una herramienta muy útil para poder
 
 ### Referencias
 No han sido usados. 
+
 # Practica 13 
 ## Practica 13 saltos condicionales
 ### resumen
@@ -648,6 +654,9 @@ Aprender a realizar operaciones aritméticas básicas en lenguaje ensamblador, e
 En esta practica aprenderemos a manejar excepciones en el ensamblador x86. En particular, se discutirá la excepción de "dividir por cero", donde se mostrará un mensaje de error al usuario cuando intente dividir un número por cero. Además, también incluirá una función que verifica si un número es cero y muestra el resultado de la división si es posible. 
 
 ### Metodología
+![image](https://github.com/OctavioPF/Lenguaje-de-interfaz/assets/111895528/3b0f0490-814a-42fa-a04e-174b88ba7f2a)
+![image](https://github.com/OctavioPF/Lenguaje-de-interfaz/assets/111895528/c0ba3bb3-5911-4760-ba93-26fe167c1497)
+
 Este código realiza una operación de división con un valor fijo de 2 y muestra el resultado por pantalla. Comienza definiendo la sección de datos, donde se almacenan los mensajes que se van a mostrar en pantalla. En la sección de bss se define una variable llamada "resultado" de un byte de tamaño, que será utilizada para almacenar el resultado de la división.
 
 En la sección de texto, comienza la ejecución del programa en la etiqueta "_start". La primera instrucción "mov eax, 4" se encarga de cargar el número de sistema que indica que se va a mostrar un mensaje en pantalla. Luego se limpia el registro edx con la instrucción "mov edx, 0", ya que no se necesita contar la cantidad de caracteres a mostrar. Se carga el número 2 en el registro ebx con la instrucción "mov ebx, 2", que será el valor utilizado para la operación de división.
