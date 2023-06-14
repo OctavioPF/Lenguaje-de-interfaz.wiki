@@ -12,7 +12,7 @@ El programa se enfoca en imprimir texto en la salida estándar de manera persona
 ### Metodología
 Descripción paso a paso del desarrollo de la práctica.
 
-`%macro imprime 2
+` %macro imprime 2
     mov eax, 4
     mov ebx, 1
     mov ecx, %1
@@ -42,7 +42,8 @@ imprime texto, lontexto
 
 mov eax, 1
 mov ebx, 0
-int 0x80`
+int 0x80 `
+
 ### Resultados
 
 ### Análisis
